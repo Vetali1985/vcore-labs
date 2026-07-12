@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "title": "VCore_Labs — studio d'ingénierie produit",
+    "description": "VCore_Labs livre des produits numériques ciblés : plateformes QR, workflows Telegram et outils commerce assistés par l'IA."
+  },
+  "nav": {
+    "projects": "Projets",
+    "craft": "Savoir-faire",
+    "contact": "Contact",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "process": "Processus"
+  },
+  "a11y": {
+    "skipToContent": "Aller au contenu",
+    "toggleTheme": "Changer le thème",
+    "selectLanguage": "Choisir la langue",
+    "themeLight": "Thème clair",
+    "themeDark": "Thème sombre",
+    "selectSkin": "Choisir le style visuel",
+    "editorialProducts": "Produits dans le visuel editorial"
+  },
+  "hero": {
+    "brand": "VCore_Labs",
+    "headline": "Des produits déjà en production.",
+    "subline": "Nous concevons, construisons et publions des apps ciblées — web, mobile et Telegram — avec un stack de prod, pas des slides.",
+    "ctaProjects": "Voir les livraisons",
+    "ctaContact": "Lancer un brief",
+    "editorialIssue": "Vol. 01 — En prod",
+    "editorialSpine": "Studio Notes"
+  },
+  "projects": {
+    "eyebrow": "En production",
+    "title": "Trois produits en production",
+    "metaStack": "Livraison full-stack",
+    "items": {
+      "qr": {
+        "name": "QR Code Studio",
+        "tagline": "Créer, brandir et mesurer des QR sur le web, l'API et le mobile.",
+        "blurb": "Codes dynamiques, analytics, abonnements et travail d'équipe sur une seule plateforme.",
+        "overview": "QR Code Studio est une plateforme pour les équipes qui ont besoin d'expériences QR brandées et mesurables — de la campagne unique à l'échelle équipe.",
+        "highlight": "Web + API + mobile sur une même surface produit.",
+        "features": [
+          "Huit types de QR : URL, Wi-Fi, vCard, PDF, liens d'apps et plus",
+          "Codes dynamiques avec historique et mise à jour du contenu",
+          "Analytics de scan : appareil, géo, chronologie",
+          "Plans d'abonnement via Stripe et Gumroad"
+        ]
+      },
+      "taskhub": {
+        "name": "Task Hub",
+        "tagline": "Mini App Telegram pour rôles, tâches et notifications dans le chat.",
+        "blurb": "Les participants créent le travail ; admins et assignés le font avancer — sans quitter Telegram.",
+        "overview": "Task Hub transforme Telegram en espace opérationnel : créer des tâches dans une Mini App, les router par rôle, et renvoyer les statuts dans le chat.",
+        "highlight": "Conçu pour les équipes déjà dans Telegram.",
+        "features": [
+          "Flux par rôles : participants, admins, assignés",
+          "Création de tâches dans la Mini App — pas via commandes chat",
+          "Notifications bot avec liens profonds vers le hub",
+          "Stockage Supabase, backend Express et grammY"
+        ]
+      },
+      "snapdone": {
+        "name": "SnapDone",
+        "tagline": "Annonces marketplace générées à partir de photos produit par IA.",
+        "blurb": "Titres, descriptions, tags et fourchettes de prix pour eBay, Etsy et Amazon.",
+        "overview": "SnapDone aide les vendeurs à transformer des photos produit en annonces prêtes pour les marketplaces : capturer, analyser, recevoir un texte structuré avec fourchette de prix.",
+        "highlight": "De la photo au brouillon d'annonce en un passage.",
+        "features": [
+          "Pipeline vision OpenAI via Supabase Edge Functions",
+          "Formats d'annonce pour eBay, Etsy et Amazon",
+          "Quotas et entitlements via RevenueCat",
+          "Auth, historique et profil sur Supabase"
+        ]
+      }
+    },
+    "detail": {
+      "back": "Retour au studio",
+      "stack": "Stack",
+      "featuresTitle": "Capacités",
+      "cta": "Discuter d'un projet similaire",
+      "open": "Ouvrir",
+      "linksTitle": "Accéder au produit",
+      "comingSoon": "Bientôt",
+      "links": {
+        "website": "Site web",
+        "appStore": "App Store",
+        "googlePlay": "Google Play",
+        "telegram": "Ouvrir dans Telegram"
+      },
+      "galleryTitle": "Captures",
+      "openImage": "Ouvrir l'image",
+      "closeImage": "Fermer l'image",
+      "prevImage": "Image précédente",
+      "nextImage": "Image suivante"
+    }
+  },
+  "craft": {
+    "eyebrow": "Comment nous construisons",
+    "title": "Craft modulaire, responsabilité claire",
+    "items": {
+      "web": {
+        "title": "Plateformes web",
+        "text": "UI produit responsive, API typées et parcours mesurables."
+      },
+      "mobile": {
+        "title": "Apps mobiles",
+        "text": "Releases Expo et React Native prêtes pour les stores et la monétisation."
+      },
+      "telegram": {
+        "title": "Surfaces Telegram",
+        "text": "Bots et Mini Apps là où les équipes travaillent déjà."
+      },
+      "ai": {
+        "title": "IA appliquée",
+        "text": "Pipelines concrets — vision, copy et automatisation avec garde-fous."
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Dites-nous ce que vous voulez livrer",
+    "text": "Un brief court : job produit, audience, plateformes et délai. Nous répondons avec un cadrage et la suite.",
+    "note": "Réponse habituelle sous un jour ouvré.",
+    "emailLabel": "Email",
+    "email": "vcorelabsstudio@gmail.com",
+    "telegramLabel": "Telegram",
+    "telegram": "@VcoreLabs",
+    "emailCta": "Écrire un email",
+    "telegramCta": "Écrire sur Telegram"
+  },
+  "footer": {
+    "rights": "VCore_Labs. Tous droits réservés.",
+    "tagline": "Studio d'ingénierie"
+  },
+  "localeNames": {
+    "en": "English",
+    "ru": "Русский",
+    "uk": "Українська",
+    "fr": "Français",
+    "it": "Italiano",
+    "es": "Español",
+    "de": "Deutsch"
+  },
+  "process": {
+    "eyebrow": "Processus",
+    "title": "Du brief à la mise en ligne",
+    "text": "Une boucle courte : figer le périmètre, livrer une tranche utilisable, puis solidifier pour la prod.",
+    "steps": {
+      "scope": {
+        "title": "Cadrage",
+        "text": "Un seul job produit, des contraintes et des métriques — pas de backlog flottant."
+      },
+      "build": {
+        "title": "Construction",
+        "text": "Des tranches verticales cliquables : UI, API, données et auth avancent ensemble."
+      },
+      "ship": {
+        "title": "Livraison",
+        "text": "Sortie store ou web, monitoring, et une voie claire pour l’itération suivante."
+      }
+    }
+  },
+  "skins": {
+    "label": "Design",
+    "chrome": "Chrome Grid",
+    "volt": "Volt Offset",
+    "tidal": "Tidal Mist",
+    "print": "Print Shop",
+    "blueprint": "Blueprint",
+    "noir": "Noir Frame",
+    "bauhaus": "Bauhaus",
+    "moss": "Moss Lab",
+    "giant": "Giant Type",
+    "editorial": "Editorial",
+    "spatial": "Spatial 3D"
+  }
+}

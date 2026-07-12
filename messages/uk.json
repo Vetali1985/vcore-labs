@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "title": "VCore_Labs — студія product-engineering",
+    "description": "VCore_Labs створює сфокусовані цифрові продукти: QR-платформи, Telegram-воркфлоу та AI-інструменти для комерції."
+  },
+  "nav": {
+    "projects": "Проєкти",
+    "craft": "Підхід",
+    "contact": "Контакти",
+    "openMenu": "Відкрити меню",
+    "closeMenu": "Закрити меню",
+    "process": "Процес"
+  },
+  "a11y": {
+    "skipToContent": "Перейти до вмісту",
+    "toggleTheme": "Перемкнути тему",
+    "selectLanguage": "Обрати мову",
+    "themeLight": "Світла тема",
+    "themeDark": "Темна тема",
+    "selectSkin": "Обрати візуальний стиль",
+    "editorialProducts": "Продукти в editorial-візуалі"
+  },
+  "hero": {
+    "brand": "VCore_Labs",
+    "headline": "Продукти, які вже працюють.",
+    "subline": "Проєктуємо, збираємо й випускаємо сфокусовані застосунки — веб, mobile і Telegram — з бойовим стеком, а не з презентаціями.",
+    "ctaProjects": "Дивитись релізи",
+    "ctaContact": "Почати бриф",
+    "editorialIssue": "Vol. 01 — У проді",
+    "editorialSpine": "Studio Notes"
+  },
+  "projects": {
+    "eyebrow": "У проді",
+    "title": "Три продукти в продакшені",
+    "metaStack": "Full-stack поставка",
+    "items": {
+      "qr": {
+        "name": "QR Code Studio",
+        "tagline": "Створення, брендинг і аналітика QR: веб, API та мобільний застосунок.",
+        "blurb": "Динамічні коди, аналітика, підписки та командна робота на одній платформі.",
+        "overview": "QR Code Studio — платформа для бізнесу та творців, яким потрібні брендовані й вимірювані QR-сценарії: від однієї кампанії до командної роботи.",
+        "highlight": "Веб + API + mobile в одному продукті.",
+        "features": [
+          "Вісім типів QR: URL, Wi-Fi, vCard, PDF, посилання на застосунки та інші",
+          "Динамічні коди з історією версій і оновленням контенту",
+          "Аналітика сканувань: пристрій, гео, таймлайн",
+          "Тарифи з білінгом через Stripe і Gumroad"
+        ]
+      },
+      "taskhub": {
+        "name": "Task Hub",
+        "tagline": "Telegram Mini App для ролей, задач і сповіщень у чаті.",
+        "blurb": "Учасники створюють задачі; адміни та виконавці ведуть їх — не виходячи з Telegram.",
+        "overview": "Task Hub перетворює Telegram на робочий простір: задачі створюються в Mini App, маршрутизуються за ролями, статуси повертаються в чат.",
+        "highlight": "Для команд, які вже живуть у Telegram.",
+        "features": [
+          "Ролі: учасник, адмін, виконавець",
+          "Створення задач у Mini App, а не командами бота",
+          "Сповіщення бота з посиланнями назад у хаб",
+          "Зберігання на Supabase, backend на Express і grammY"
+        ]
+      },
+      "snapdone": {
+        "name": "SnapDone",
+        "tagline": "Оголошення для маркетплейсів за фото товару з AI.",
+        "blurb": "Заголовки, описи, теги та ціновий діапазон під eBay, Etsy і Amazon.",
+        "overview": "SnapDone допомагає продавцям перетворювати фото товару на готові чернетки оголошень: зняти, проаналізувати й отримати структурований текст з оцінкою ціни.",
+        "highlight": "Від фото до чернетки лістингу за один прохід.",
+        "features": [
+          "Vision-пайплайн OpenAI через Supabase Edge Functions",
+          "Формати лістингу під eBay, Etsy і Amazon",
+          "Квоти та підписки через RevenueCat",
+          "Auth, історія та профіль на Supabase"
+        ]
+      }
+    },
+    "detail": {
+      "back": "Назад до студії",
+      "stack": "Стек",
+      "featuresTitle": "Можливості",
+      "cta": "Обговорити схожий продукт",
+      "open": "Відкрити",
+      "linksTitle": "Відкрити продукт",
+      "comingSoon": "Незабаром",
+      "links": {
+        "website": "Сайт",
+        "appStore": "App Store",
+        "googlePlay": "Google Play",
+        "telegram": "Відкрити в Telegram"
+      },
+      "galleryTitle": "Скріншоти",
+      "openImage": "Відкрити фото",
+      "closeImage": "Закрити фото",
+      "prevImage": "Попереднє фото",
+      "nextImage": "Наступне фото"
+    }
+  },
+  "craft": {
+    "eyebrow": "Як ми будуємо",
+    "title": "Модульний крафт і чітка відповідальність",
+    "items": {
+      "web": {
+        "title": "Веб-платформи",
+        "text": "Адаптивні продуктові UI, типізовані API та вимірювані сценарії."
+      },
+      "mobile": {
+        "title": "Мобільні застосунки",
+        "text": "Релізи на Expo та React Native з монетизацією під стори."
+      },
+      "telegram": {
+        "title": "Telegram-поверхні",
+        "text": "Боти та Mini Apps там, де команди вже працюють."
+      },
+      "ai": {
+        "title": "Прикладний AI",
+        "text": "Практичні пайплайни: vision, тексти та автоматизація з обмеженнями."
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Контакти",
+    "title": "Розкажіть, що хочете випустити",
+    "text": "Короткий бриф: задача продукту, аудиторія, платформи й строки. Відповімо зі скопом і наступним кроком.",
+    "note": "Зазвичай відповідаємо протягом одного робочого дня.",
+    "emailLabel": "Email",
+    "email": "vcorelabsstudio@gmail.com",
+    "telegramLabel": "Telegram",
+    "telegram": "@VcoreLabs",
+    "emailCta": "Написати на email",
+    "telegramCta": "Написати в Telegram"
+  },
+  "footer": {
+    "rights": "VCore_Labs. Усі права захищено.",
+    "tagline": "Engineering-студія"
+  },
+  "localeNames": {
+    "en": "English",
+    "ru": "Русский",
+    "uk": "Українська",
+    "fr": "Français",
+    "it": "Italiano",
+    "es": "Español",
+    "de": "Deutsch"
+  },
+  "process": {
+    "eyebrow": "Процес",
+    "title": "Від брифу до релізу",
+    "text": "Короткий цикл: фіксуємо задачу, віддаємо робочий зріз, потім доводимо до продакшену.",
+    "steps": {
+      "scope": {
+        "title": "Скоп",
+        "text": "Одне продуктове завдання, обмеження й метрики успіху — без розмитого беклогу."
+      },
+      "build": {
+        "title": "Збірка",
+        "text": "Вертикальні зрізи, які можна клікнути: UI, API, дані й auth рухаються разом."
+      },
+      "ship": {
+        "title": "Реліз",
+        "text": "Вихід у стор або веб, моніторинг і зрозумілий шлях до наступної ітерації."
+      }
+    }
+  },
+  "skins": {
+    "label": "Дизайн",
+    "chrome": "Chrome Grid",
+    "volt": "Volt Offset",
+    "tidal": "Tidal Mist",
+    "print": "Print Shop",
+    "blueprint": "Blueprint",
+    "noir": "Noir Frame",
+    "bauhaus": "Bauhaus",
+    "moss": "Moss Lab",
+    "giant": "Giant Type",
+    "editorial": "Editorial",
+    "spatial": "Spatial 3D"
+  }
+}

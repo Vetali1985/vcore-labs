@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "title": "VCore_Labs — Product-Engineering-Studio",
+    "description": "VCore_Labs liefert fokussierte digitale Produkte: QR-Plattformen, Telegram-Workflows und KI-gestützte Commerce-Tools."
+  },
+  "nav": {
+    "projects": "Projekte",
+    "craft": "Handwerk",
+    "contact": "Kontakt",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "process": "Prozess"
+  },
+  "a11y": {
+    "skipToContent": "Zum Inhalt springen",
+    "toggleTheme": "Farbschema umschalten",
+    "selectLanguage": "Sprache wählen",
+    "themeLight": "Helles Theme",
+    "themeDark": "Dunkles Theme",
+    "selectSkin": "Visuellen Stil wählen",
+    "editorialProducts": "Produkte im Editorial-Visual"
+  },
+  "hero": {
+    "brand": "VCore_Labs",
+    "headline": "Produkte, die schon laufen.",
+    "subline": "Wir konzipieren, bauen und releasen fokussierte Apps — Web, Mobile und Telegram — mit Produktions-Stack, nicht mit Folien.",
+    "ctaProjects": "Releases ansehen",
+    "ctaContact": "Brief starten",
+    "editorialIssue": "Vol. 01 — Live",
+    "editorialSpine": "Studio Notes"
+  },
+  "projects": {
+    "eyebrow": "Live",
+    "title": "Drei Produkte in Produktion",
+    "metaStack": "Full-Stack-Lieferung",
+    "items": {
+      "qr": {
+        "name": "QR Code Studio",
+        "tagline": "QR-Codes erstellen, branden und messen — Web, API und Mobile.",
+        "blurb": "Dynamische Codes, Analytics, Abos und Team-Workflows auf einer Plattform.",
+        "overview": "QR Code Studio ist die Plattform für Unternehmen und Creator, die gebrandete, messbare QR-Erlebnisse brauchen — von einzelnen Kampagnen bis zum Team-Betrieb.",
+        "highlight": "Web + API + Mobile in einer Produktfläche.",
+        "features": [
+          "Acht QR-Typen inklusive URL, Wi-Fi, vCard, PDF und App-Links",
+          "Dynamische Codes mit Versionshistorie und Live-Content-Updates",
+          "Scan-Analytics mit Gerät, Geo und Timeline",
+          "Abo-Pläne mit Stripe- und Gumroad-Billing"
+        ]
+      },
+      "taskhub": {
+        "name": "Task Hub",
+        "tagline": "Telegram Mini App für Rollen, Aufgaben und Chat-Benachrichtigungen.",
+        "blurb": "Teilnehmer erstellen Arbeit; Admins und Bearbeiter steuern sie — ohne Telegram zu verlassen.",
+        "overview": "Task Hub macht Telegram zum operativen Workspace: Aufgaben in einer Mini App anlegen, nach Rolle routen und Statusupdates zurück in den Chat senden.",
+        "highlight": "Für Teams, die bereits in Telegram leben.",
+        "features": [
+          "Rollenbasierte Flows für Teilnehmer, Admins und Bearbeiter",
+          "Aufgabenerstellung in der Telegram Mini App — nicht per Chat-Befehl",
+          "Bot-Benachrichtigungen mit Deep Links zurück in den Hub",
+          "Supabase-Speicher mit Express- und grammY-Backend"
+        ]
+      },
+      "snapdone": {
+        "name": "SnapDone",
+        "tagline": "Marktplatz-Listings aus Produktfotos mit KI.",
+        "blurb": "Titel, Beschreibungen, Tags und Preisspannen für eBay, Etsy und Amazon.",
+        "overview": "SnapDone hilft Verkäufern, Produktfotos in marktreife Listings zu verwandeln: aufnehmen, analysieren und strukturierten Text mit Preisempfehlung erhalten.",
+        "highlight": "Vom Foto zum Listing-Entwurf in einem Durchgang.",
+        "features": [
+          "Vision-Pipeline über OpenAI via Supabase Edge Functions",
+          "Listing-Formate für eBay, Etsy und Amazon",
+          "Kontingente und Entitlements mit RevenueCat",
+          "Auth, Historie und Profil-Sync auf Supabase"
+        ]
+      }
+    },
+    "detail": {
+      "back": "Zurück zum Studio",
+      "stack": "Stack",
+      "featuresTitle": "Funktionen",
+      "cta": "Ähnliches Produkt besprechen",
+      "open": "Öffnen",
+      "linksTitle": "Produkt öffnen",
+      "comingSoon": "Demnächst",
+      "links": {
+        "website": "Website",
+        "appStore": "App Store",
+        "googlePlay": "Google Play",
+        "telegram": "In Telegram öffnen"
+      },
+      "galleryTitle": "Screenshots",
+      "openImage": "Bild öffnen",
+      "closeImage": "Bild schließen",
+      "prevImage": "Vorheriges Bild",
+      "nextImage": "Nächstes Bild"
+    }
+  },
+  "craft": {
+    "eyebrow": "Wie wir bauen",
+    "title": "Modulares Handwerk, klare Ownership",
+    "items": {
+      "web": {
+        "title": "Web-Plattformen",
+        "text": "Responsive Produkt-UIs mit typisierten APIs und messbaren Flows."
+      },
+      "mobile": {
+        "title": "Mobile Apps",
+        "text": "Expo- und React-Native-Releases mit Store-tauglicher Monetarisierung."
+      },
+      "telegram": {
+        "title": "Telegram-Oberflächen",
+        "text": "Bots und Mini Apps dort, wo Teams bereits arbeiten."
+      },
+      "ai": {
+        "title": "Angewandte KI",
+        "text": "Praktische Pipelines — Vision, Copy und Automation mit Leitplanken."
+      }
+    }
+  },
+  "contact": {
+    "eyebrow": "Kontakt",
+    "title": "Sag uns, was du shippen willst",
+    "text": "Kurzes Briefing: Produkt-Job, Audience, Plattformen und Timeline. Wir antworten mit Scope und nächstem Schritt.",
+    "note": "Antwort meist innerhalb eines Werktags.",
+    "emailLabel": "Email",
+    "email": "vcorelabsstudio@gmail.com",
+    "telegramLabel": "Telegram",
+    "telegram": "@VcoreLabs",
+    "emailCta": "E-Mail schreiben",
+    "telegramCta": "Auf Telegram schreiben"
+  },
+  "footer": {
+    "rights": "VCore_Labs. Alle Rechte vorbehalten.",
+    "tagline": "Engineering-Studio"
+  },
+  "localeNames": {
+    "en": "English",
+    "ru": "Русский",
+    "uk": "Українська",
+    "fr": "Français",
+    "it": "Italiano",
+    "es": "Español",
+    "de": "Deutsch"
+  },
+  "process": {
+    "eyebrow": "Prozess",
+    "title": "Vom Briefing zum Release",
+    "text": "Kurzer Loop: Scope fixieren, einen klickbaren Slice liefern, dann für Produktion härten.",
+    "steps": {
+      "scope": {
+        "title": "Scope",
+        "text": "Ein Produkt-Job, Constraints und Erfolgskriterien — kein treibender Backlog."
+      },
+      "build": {
+        "title": "Build",
+        "text": "Vertikale Slices zum Klicken: UI, API, Daten und Auth bewegen sich gemeinsam."
+      },
+      "ship": {
+        "title": "Ship",
+        "text": "Store- oder Web-Release, Monitoring und ein klarer Weg zur nächsten Iteration."
+      }
+    }
+  },
+  "skins": {
+    "label": "Design",
+    "chrome": "Chrome Grid",
+    "volt": "Volt Offset",
+    "tidal": "Tidal Mist",
+    "print": "Print Shop",
+    "blueprint": "Blueprint",
+    "noir": "Noir Frame",
+    "bauhaus": "Bauhaus",
+    "moss": "Moss Lab",
+    "giant": "Giant Type",
+    "editorial": "Editorial",
+    "spatial": "Spatial 3D"
+  }
+}
