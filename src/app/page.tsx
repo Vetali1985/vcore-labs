@@ -1,5 +1,24 @@
-import { redirect } from "next/navigation";
-
+/** Static-export friendly root redirect — `redirect()` is not emitted for `output: "export"`. */
 export default function RootPage() {
-  redirect("/en/");
+  return (
+    <html lang="en">
+      <head>
+        <meta charSet="utf-8" />
+        <meta httpEquiv="refresh" content="0;url=/en/" />
+        <meta name="robots" content="noindex" />
+        <link rel="canonical" href="/en/" />
+        <title>VCore_Labs</title>
+      </head>
+      <body>
+        <p>
+          <a href="/en/">Continue to VCore_Labs</a>
+        </p>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: "location.replace('/en/');",
+          }}
+        />
+      </body>
+    </html>
+  );
 }
