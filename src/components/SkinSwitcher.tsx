@@ -71,7 +71,7 @@ export function SkinSwitcher() {
           id={listId}
           role="listbox"
           aria-label={tA11y("selectSkin")}
-          className="skin-menu absolute right-0 top-[calc(100%+0.4rem)] z-50 max-h-[min(70vh,32rem)] w-[min(24rem,calc(100vw-2rem))] overflow-y-auto border border-border bg-tile p-2 shadow-[var(--shadow-tile)]"
+          className="skin-menu fixed left-3 right-3 top-[5.35rem] z-[100] max-h-[min(70vh,32rem)] overflow-y-auto border border-border bg-tile p-2 shadow-[var(--shadow-tile)] sm:absolute sm:left-auto sm:right-0 sm:top-[calc(100%+0.4rem)] sm:w-[min(22rem,calc(100vw-2rem))]"
         >
           <p className="px-2 pb-2 pt-1 font-display text-[0.65rem] font-semibold uppercase tracking-[0.16em] text-muted">
             {t("label")}
