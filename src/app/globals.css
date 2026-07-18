@@ -1470,6 +1470,7 @@ html[data-skin="editorial"] section h2.font-display {
 }
 
 html[data-skin="editorial"] #projects .grid,
+html[data-skin="editorial"] #about .grid,
 html[data-skin="editorial"] #craft .grid {
   gap: 2rem 1.5rem;
 }
@@ -1659,6 +1660,7 @@ html[data-skin="spatial"] .eyebrow-retro {
 }
 
 html[data-skin="spatial"] #projects,
+html[data-skin="spatial"] #about,
 html[data-skin="spatial"] #process,
 html[data-skin="spatial"] #craft,
 html[data-skin="spatial"] #contact {

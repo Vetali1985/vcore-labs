@@ -19,6 +19,12 @@ import {
   SkinProvider,
   skinBootstrapScript,
 } from "@/components/SkinProvider";
+import { SeoJsonLd } from "@/components/SeoJsonLd";
+import {
+  absoluteUrl,
+  getSiteUrl,
+  languageAlternates,
+} from "@/lib/site";
 import "../globals.css";
 
 const orbitron = Orbitron({
@@ -93,10 +99,66 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
+  const siteUrl = getSiteUrl();
+  const pageUrl = absoluteUrl(locale);
+  const title = t("title");
+  const description = t("description");
 
   return {
-    title: t("title"),
-    description: t("description"),
+    metadataBase: new URL(siteUrl),
+    title,
+    description,
+    applicationName: "VCore_Labs",
+    authors: [{ name: "VCore_Labs" }],
+    creator: "VCore_Labs",
+    publisher: "VCore_Labs",
+    category: "technology",
+    keywords: [
+      "VCore_Labs",
+      "product engineering",
+      "React Native",
+      "Expo",
+      "Supabase",
+      "Telegram Mini App",
+      "OpenAI",
+    ],
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-image-preview": "large",
+        "max-snippet": -1,
+        "max-video-preview": -1,
+      },
+    },
+    alternates: {
+      canonical: pageUrl,
+      languages: languageAlternates(),
+    },
+    openGraph: {
+      type: "website",
+      url: pageUrl,
+      title,
+      description,
+      siteName: "VCore_Labs",
+      locale,
+      images: [
+        {
+          url: "/icon.png",
+          width: 512,
+          height: 512,
+          alt: "VCore_Labs",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary",
+      title,
+      description,
+      images: ["/icon.png"],
+    },
     icons: {
       icon: [
         { url: "/favicon.ico", sizes: "32x32" },
@@ -138,6 +200,7 @@ export default async function LocaleLayout({ children, params }: Props) {
         <script dangerouslySetInnerHTML={{ __html: skinBootstrapScript }} />
       </head>
       <body className={`${fontVariables} min-h-screen antialiased`}>
+        <SeoJsonLd locale={locale} />
         <NextIntlClientProvider messages={messages}>
           <ThemeProvider>
             <SkinProvider>{children}</SkinProvider>

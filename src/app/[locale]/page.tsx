@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { SiteNav } from "@/components/SiteNav";
 import { Hero } from "@/components/Hero";
 import { ProjectsBento } from "@/components/ProjectsBento";
+import { AboutBento } from "@/components/AboutBento";
 import { ProcessBento } from "@/components/ProcessBento";
 import { CraftBento } from "@/components/CraftBento";
 import { ContactStub } from "@/components/ContactStub";
@@ -26,6 +27,7 @@ export default async function LocalePage({ params }: Props) {
       <main id="main">
         <Hero />
         <ProjectsBento />
+        <AboutBento />
         <ProcessBento />
         <CraftBento />
         <ContactStub />

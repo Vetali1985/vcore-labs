@@ -5,6 +5,7 @@
   },
   "nav": {
     "projects": "Proyectos",
+    "about": "Nosotros",
     "craft": "Enfoque",
     "contact": "Contacto",
     "openMenu": "Abrir menú",
@@ -93,6 +94,25 @@
       "closeImage": "Cerrar imagen",
       "prevImage": "Imagen anterior",
       "nextImage": "Imagen siguiente"
+    }
+  },
+  "about": {
+    "eyebrow": "Nosotros",
+    "title": "Somos VCore_Labs",
+    "text": "Un pequeño estudio de producto sin capas de más: un ciclo — de la idea al usuario real. No hacemos presentaciones por las presentaciones — cada producto va a producción, consigue primeros usuarios y evoluciona con el feedback, no con un roadmap en papel.",
+    "items": {
+      "path": {
+        "title": "Camino",
+        "text": "Empezamos con trabajos distintos y código en el tiempo libre — pero pronto vimos que los productos piden atención completa, no una hora por la noche. Por eso pasamos a desarrollo a tiempo completo: ahora es el trabajo principal, no un proyecto paralelo."
+      },
+      "approach": {
+        "title": "Enfoque",
+        "text": "El foco gana a las features. Un producto — un problema claro, mínimo scope difuso. Primero un release que funciona, luego iteraciones con datos: lo que la gente usa de verdad, no lo que parece lógico."
+      },
+      "stack": {
+        "title": "Stack",
+        "text": "React Native y Expo para apps móviles, Supabase y MongoDB para datos, Node/Express en el backend, OpenAI para features de IA, Paddle para monetización sin burocracia extra. Un stack de combate, probado en productos reales en producción."
+      }
     }
   },
   "craft": {

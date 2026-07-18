@@ -10,6 +10,7 @@ import { SkinSwitcher } from "./SkinSwitcher";
 
 const links = [
   { href: "/#projects" as const, key: "projects" as const },
+  { href: "/#about" as const, key: "about" as const },
   { href: "/#process" as const, key: "process" as const },
   { href: "/#craft" as const, key: "craft" as const },
   { href: "/#contact" as const, key: "contact" as const },

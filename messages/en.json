@@ -5,6 +5,7 @@
   },
   "nav": {
     "projects": "Projects",
+    "about": "About",
     "craft": "Craft",
     "contact": "Contact",
     "openMenu": "Open menu",
@@ -93,6 +94,25 @@
       "closeImage": "Close image",
       "prevImage": "Previous image",
       "nextImage": "Next image"
+    }
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "We are VCore_Labs",
+    "text": "A small product studio without extra layers: one loop — from idea to a real user. We don't build decks for the sake of decks — every product ships to production, gets its first users, and evolves from feedback, not from a roadmap on paper.",
+    "items": {
+      "path": {
+        "title": "Path",
+        "text": "We started with day jobs and code after hours — then realized products need full attention, not evening slots. So we went all-in on building: this is the main work now, not a side project."
+      },
+      "approach": {
+        "title": "Approach",
+        "text": "Focus beats features. One product — one clear problem, minimal fuzzy scope. Ship a working release first, then iterate on data: what people actually use, not what seems logical."
+      },
+      "stack": {
+        "title": "Stack",
+        "text": "React Native and Expo for mobile apps, Supabase and MongoDB for data, Node/Express on the backend, OpenAI for AI features, Paddle for monetization without extra bureaucracy. A battle-tested stack proven in real production products."
+      }
     }
   },
   "craft": {
