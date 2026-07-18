@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { Compass, Crosshair, Settings2 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
+import { studioStack } from "@/lib/projects";
 import { MotionReveal } from "./MotionReveal";
 
 const itemIds = ["path", "approach", "stack"] as const;
@@ -12,6 +13,9 @@ const icons: Record<(typeof itemIds)[number], LucideIcon> = {
   approach: Crosshair,
   stack: Settings2,
 };
+
+const pathTagIds = ["fullTime", "ownProducts", "noSide"] as const;
+const approachTagIds = ["oneProblem", "shipFirst", "iterateData"] as const;
 
 export function AboutBento() {
   const t = useTranslations("about");
@@ -31,11 +35,12 @@ export function AboutBento() {
           </p>
         </MotionReveal>
 
-        <div className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-3">
+        <div className="mt-10 grid grid-cols-1 gap-4 md:grid-cols-3 md:items-stretch">
           {itemIds.map((id, index) => {
             const Icon = icons[id];
+
             return (
-              <MotionReveal key={id} className="view-drift" delay={0.06 * index}>
+              <MotionReveal key={id} className="view-drift h-full" delay={0.06 * index}>
                 <article className="tile flex h-full min-h-[14rem] flex-col p-5 md:p-6">
                   <Icon className="h-5 w-5 text-chrome" aria-hidden />
                   <h3 className="mt-6 font-display text-lg font-semibold uppercase tracking-wide text-foreground">
@@ -44,6 +49,38 @@ export function AboutBento() {
                   <p className="mt-2 text-sm leading-relaxed text-muted">
                     {t(`items.${id}.text`)}
                   </p>
+                  <ul className="mt-auto flex flex-wrap gap-2 pt-4">
+                    {id === "stack"
+                      ? studioStack.map((item) => (
+                          <li
+                            key={item}
+                            className="border border-border bg-tile-muted px-2.5 py-1 font-display text-[0.65rem] font-semibold uppercase tracking-wider text-muted"
+                          >
+                            {item}
+                          </li>
+                        ))
+                      : null}
+                    {id === "path"
+                      ? pathTagIds.map((tagId) => (
+                          <li
+                            key={tagId}
+                            className="border border-border bg-tile-muted px-2.5 py-1 font-display text-[0.65rem] font-semibold uppercase tracking-wider text-muted"
+                          >
+                            {t(`items.path.tags.${tagId}`)}
+                          </li>
+                        ))
+                      : null}
+                    {id === "approach"
+                      ? approachTagIds.map((tagId) => (
+                          <li
+                            key={tagId}
+                            className="border border-border bg-tile-muted px-2.5 py-1 font-display text-[0.65rem] font-semibold uppercase tracking-wider text-muted"
+                          >
+                            {t(`items.approach.tags.${tagId}`)}
+                          </li>
+                        ))
+                      : null}
+                  </ul>
                 </article>
               </MotionReveal>
             );

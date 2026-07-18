@@ -45,7 +45,7 @@
           "Otto tipi di QR: URL, Wi-Fi, vCard, PDF, link app e altro",
           "Codici dinamici con storico versioni e aggiornamento contenuti",
           "Analytics di scansione: device, geo, timeline",
-          "Piani di abbonamento con Stripe e Gumroad"
+          "Piani di abbonamento con Stripe e Paddle"
         ]
       },
       "taskhub": {
@@ -103,15 +103,25 @@
     "items": {
       "path": {
         "title": "Percorso",
-        "text": "Abbiamo iniziato con lavori diversi e codice nel tempo libero — poi abbiamo capito che i prodotti chiedono attenzione piena, non un'ora la sera. Quindi siamo passati allo sviluppo a tempo pieno: ora è il lavoro principale, non un side project."
+        "text": "Abbiamo iniziato con lavori diversi e codice nel tempo libero — poi abbiamo capito che i prodotti chiedono attenzione piena, non un'ora la sera. Quindi siamo passati allo sviluppo a tempo pieno: ora è il lavoro principale, non un side project.",
+        "tags": {
+          "fullTime": "Full-time",
+          "ownProducts": "Prodotti propri",
+          "noSide": "Niente side project"
+        }
       },
       "approach": {
         "title": "Approccio",
-        "text": "Il focus batte le feature. Un prodotto — un problema chiaro, scope sfocato al minimo. Prima una release che funziona, poi iterazioni sui dati: ciò che le persone usano davvero, non ciò che sembra logico."
+        "text": "Il focus batte le feature. Un prodotto — un problema chiaro, scope sfocato al minimo. Prima una release che funziona, poi iterazioni sui dati: ciò che le persone usano davvero, non ciò che sembra logico.",
+        "tags": {
+          "oneProblem": "Un problema",
+          "shipFirst": "Prima ship",
+          "iterateData": "Iterare sui dati"
+        }
       },
       "stack": {
         "title": "Stack",
-        "text": "React Native ed Expo per le app mobile, Supabase e MongoDB per i dati, Node/Express nel backend, OpenAI per le feature AI, Paddle per la monetizzazione senza burocrazia extra. Uno stack di battaglia, provato su prodotti reali in produzione."
+        "text": "Ricavato dai prodotti in produzione: React ed Expo per web e mobile, Express/Node per le API, MongoDB in QR Code Studio, Supabase + Edge Functions in Task Hub e SnapDone, grammY per le Telegram Mini Apps, OpenAI Vision per i listing. Monetizzazione con Stripe, Paddle e RevenueCat. Lo stesso stack che gira sui release vivi — non sulle demo."
       }
     }
   },

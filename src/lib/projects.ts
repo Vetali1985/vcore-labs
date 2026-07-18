@@ -23,7 +23,7 @@ export const projectIds = ["qr", "taskhub", "snapdone"] as const;
 export const projects: readonly ProjectMeta[] = [
   {
     id: "qr",
-    stack: ["React", "Express", "MongoDB", "Expo"],
+    stack: ["React", "Expo", "Express", "MongoDB", "Stripe", "Paddle"],
     accent: "var(--accent-qr)",
     span: "md:col-span-2 md:grid md:grid-cols-subgrid",
     featured: true,
@@ -45,7 +45,7 @@ export const projects: readonly ProjectMeta[] = [
   },
   {
     id: "taskhub",
-    stack: ["React", "grammY", "Supabase"],
+    stack: ["React", "Express", "grammY", "Supabase", "Telegram Mini Apps"],
     accent: "var(--accent-task)",
     span: "",
     links: [
@@ -61,7 +61,7 @@ export const projects: readonly ProjectMeta[] = [
   },
   {
     id: "snapdone",
-    stack: ["Expo", "Supabase", "OpenAI"],
+    stack: ["Expo", "React Native", "Supabase", "OpenAI", "RevenueCat"],
     accent: "var(--accent-snap)",
     span: "",
     links: [
@@ -78,6 +78,24 @@ export const projects: readonly ProjectMeta[] = [
       "/projects/snapdone/screen-3.webp",
     ],
   },
+] as const;
+
+/** Aggregated production stack across shipped products. */
+export const studioStack = [
+  "React",
+  "React Native",
+  "Expo",
+  "Express",
+  "Node.js",
+  "MongoDB",
+  "Supabase",
+  "Edge Functions",
+  "grammY",
+  "Telegram Mini Apps",
+  "OpenAI",
+  "Stripe",
+  "Paddle",
+  "RevenueCat",
 ] as const;
 
 export function isProjectId(value: string): value is ProjectId {

@@ -116,11 +116,18 @@ export async function generateMetadata({
     keywords: [
       "VCore_Labs",
       "product engineering",
+      "React",
       "React Native",
       "Expo",
+      "Express",
+      "MongoDB",
       "Supabase",
+      "grammY",
       "Telegram Mini App",
       "OpenAI",
+      "Stripe",
+      "Paddle",
+      "RevenueCat",
     ],
     robots: {
       index: true,
