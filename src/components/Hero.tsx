@@ -2,7 +2,6 @@
 
 import { useTranslations } from "next-intl";
 import { motion, useReducedMotion } from "framer-motion";
-import { EditorialHeroVisual } from "./EditorialHeroVisual";
 
 export function Hero() {
   const t = useTranslations("hero");
@@ -26,57 +25,6 @@ export function Hero() {
         className="hero-horizon pointer-events-none absolute inset-x-[-10%] bottom-[-8%] h-[48%] opacity-70"
         aria-hidden
       />
-
-      <div className="hero-volt-slash" aria-hidden />
-
-      <div className="hero-tidal-blobs" aria-hidden>
-        <span />
-        <span />
-        <span />
-      </div>
-
-      <div className="hero-print-marks" aria-hidden>
-        <i />
-        <i />
-        <i />
-        <i />
-      </div>
-
-      <div className="hero-blueprint-frame" aria-hidden>
-        <span />
-        <span />
-        <span />
-        <span />
-      </div>
-
-      <div className="hero-noir-bars" aria-hidden>
-        <span />
-        <span />
-      </div>
-
-      <div className="hero-bauhaus-geo" aria-hidden>
-        <span className="bauhaus-sq" />
-        <span className="bauhaus-ci" />
-        <span className="bauhaus-tri" />
-      </div>
-
-      <div className="hero-moss-canopy" aria-hidden>
-        <span />
-        <span />
-        <span />
-      </div>
-
-      <div className="hero-giant-wash" aria-hidden>
-        <span>{t("brand")}</span>
-      </div>
-
-      <div className="hero-editorial-rule" aria-hidden />
-
-      <div className="hero-spatial-stage" aria-hidden>
-        <span className="spatial-plane spatial-plane-a" />
-        <span className="spatial-plane spatial-plane-b" />
-        <span className="spatial-plane spatial-plane-c" />
-      </div>
 
       <div
         className="hero-chrome-bento pointer-events-none absolute inset-x-0 top-24 mx-auto hidden h-[min(22rem,42svh)] w-full max-w-5xl md:block"
@@ -142,8 +90,6 @@ export function Hero() {
           </a>
         </motion.div>
       </div>
-
-      <EditorialHeroVisual />
     </section>
   );
 }

@@ -6,7 +6,6 @@ import { Menu, X } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { ThemeToggle } from "./ThemeToggle";
-import { SkinSwitcher } from "./SkinSwitcher";
 
 const links = [
   { href: "/#projects" as const, key: "projects" as const },
@@ -55,7 +54,6 @@ export function SiteNav() {
         </div>
 
         <div className="flex items-center gap-2">
-          <SkinSwitcher />
           <LanguageSwitcher />
           <ThemeToggle />
           <button

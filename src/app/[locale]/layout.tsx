@@ -2,23 +2,9 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
-import {
-  Orbitron,
-  Exo_2,
-  Syne,
-  Manrope,
-  Sora,
-  Archivo,
-  IBM_Plex_Sans,
-  JetBrains_Mono,
-  Source_Serif_4,
-} from "next/font/google";
+import { Orbitron, Exo_2 } from "next/font/google";
 import { routing } from "@/i18n/routing";
 import { ThemeProvider } from "@/components/ThemeProvider";
-import {
-  SkinProvider,
-  skinBootstrapScript,
-} from "@/components/SkinProvider";
 import { SeoJsonLd } from "@/components/SeoJsonLd";
 import {
   absoluteUrl,
@@ -36,50 +22,6 @@ const orbitron = Orbitron({
 const exo = Exo_2({
   subsets: ["latin", "latin-ext", "cyrillic"],
   variable: "--font-exo",
-  display: "swap",
-});
-
-const syne = Syne({
-  subsets: ["latin", "latin-ext"],
-  variable: "--font-syne",
-  display: "swap",
-});
-
-const manrope = Manrope({
-  subsets: ["latin", "latin-ext", "cyrillic"],
-  variable: "--font-manrope",
-  display: "swap",
-});
-
-const sora = Sora({
-  subsets: ["latin", "latin-ext"],
-  variable: "--font-sora",
-  display: "swap",
-});
-
-const archivo = Archivo({
-  subsets: ["latin", "latin-ext"],
-  variable: "--font-archivo",
-  display: "swap",
-  weight: ["400", "600", "700", "800"],
-});
-
-const ibmPlex = IBM_Plex_Sans({
-  subsets: ["latin", "latin-ext", "cyrillic"],
-  variable: "--font-ibm-plex",
-  display: "swap",
-  weight: ["400", "500", "600", "700"],
-});
-
-const jetbrains = JetBrains_Mono({
-  subsets: ["latin", "latin-ext", "cyrillic"],
-  variable: "--font-jetbrains",
-  display: "swap",
-});
-
-const sourceSerif = Source_Serif_4({
-  subsets: ["latin", "latin-ext", "cyrillic"],
-  variable: "--font-source-serif",
   display: "swap",
 });
 
@@ -179,17 +121,7 @@ export async function generateMetadata({
   };
 }
 
-const fontVariables = [
-  orbitron.variable,
-  exo.variable,
-  syne.variable,
-  manrope.variable,
-  sora.variable,
-  archivo.variable,
-  ibmPlex.variable,
-  jetbrains.variable,
-  sourceSerif.variable,
-].join(" ");
+const fontVariables = [orbitron.variable, exo.variable].join(" ");
 
 export default async function LocaleLayout({ children, params }: Props) {
   const { locale } = await params;
@@ -202,16 +134,11 @@ export default async function LocaleLayout({ children, params }: Props) {
   const messages = await getMessages();
 
   return (
-    <html lang={locale} suppressHydrationWarning data-skin="chrome" data-accent="sunset">
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: skinBootstrapScript }} />
-      </head>
+    <html lang={locale} suppressHydrationWarning data-accent="sunset">
       <body className={`${fontVariables} min-h-screen antialiased`}>
         <SeoJsonLd locale={locale} />
         <NextIntlClientProvider messages={messages}>
-          <ThemeProvider>
-            <SkinProvider>{children}</SkinProvider>
-          </ThemeProvider>
+          <ThemeProvider>{children}</ThemeProvider>
         </NextIntlClientProvider>
       </body>
     </html>

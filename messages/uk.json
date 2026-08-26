@@ -17,18 +17,14 @@
     "toggleTheme": "Перемкнути тему",
     "selectLanguage": "Обрати мову",
     "themeLight": "Світла тема",
-    "themeDark": "Темна тема",
-    "selectSkin": "Обрати візуальний стиль",
-    "editorialProducts": "Продукти в editorial-візуалі"
+    "themeDark": "Темна тема"
   },
   "hero": {
     "brand": "VCore_Labs",
     "headline": "Продукти, які вже працюють.",
     "subline": "Проєктуємо, збираємо й випускаємо сфокусовані застосунки — веб, mobile і Telegram — з бойовим стеком, а не з презентаціями.",
     "ctaProjects": "Дивитись релізи",
-    "ctaContact": "Почати бриф",
-    "editorialIssue": "Vol. 01 — У проді",
-    "editorialSpine": "Studio Notes"
+    "ctaContact": "Почати бриф"
   },
   "projects": {
     "eyebrow": "У проді",
@@ -190,19 +186,5 @@
         "text": "Вихід у стор або веб, моніторинг і зрозумілий шлях до наступної ітерації."
       }
     }
-  },
-  "skins": {
-    "label": "Дизайн",
-    "chrome": "Chrome Grid",
-    "volt": "Volt Offset",
-    "tidal": "Tidal Mist",
-    "print": "Print Shop",
-    "blueprint": "Blueprint",
-    "noir": "Noir Frame",
-    "bauhaus": "Bauhaus",
-    "moss": "Moss Lab",
-    "giant": "Giant Type",
-    "editorial": "Editorial",
-    "spatial": "Spatial 3D"
   }
 }

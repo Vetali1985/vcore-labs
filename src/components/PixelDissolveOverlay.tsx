@@ -106,7 +106,7 @@ export function PixelDissolveOverlay({
   snapshot,
   onDone,
   durationMs = 2400,
-  className = "editorial-pixel-canvas",
+  className = "pixel-dissolve-canvas",
 }: PixelDissolveOverlayProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const onDoneRef = useRef(onDone);

@@ -17,18 +17,14 @@
     "toggleTheme": "Toggle color theme",
     "selectLanguage": "Select language",
     "themeLight": "Light theme",
-    "themeDark": "Dark theme",
-    "selectSkin": "Select visual style",
-    "editorialProducts": "Products in editorial visual"
+    "themeDark": "Dark theme"
   },
   "hero": {
     "brand": "VCore_Labs",
     "headline": "Ship products that already work.",
     "subline": "We design, build, and release focused apps — web, mobile, and Telegram — with production stacks, not slide decks.",
     "ctaProjects": "See shipped work",
-    "ctaContact": "Start a brief",
-    "editorialIssue": "Vol. 01 — Shipped",
-    "editorialSpine": "Studio Notes"
+    "ctaContact": "Start a brief"
   },
   "projects": {
     "eyebrow": "Shipped",
@@ -190,19 +186,5 @@
         "text": "Store or web release, monitoring, and a clear path for the next iteration."
       }
     }
-  },
-  "skins": {
-    "label": "Design",
-    "chrome": "Chrome Grid",
-    "volt": "Volt Offset",
-    "tidal": "Tidal Mist",
-    "print": "Print Shop",
-    "blueprint": "Blueprint",
-    "noir": "Noir Frame",
-    "bauhaus": "Bauhaus",
-    "moss": "Moss Lab",
-    "giant": "Giant Type",
-    "editorial": "Editorial",
-    "spatial": "Spatial 3D"
   }
 }

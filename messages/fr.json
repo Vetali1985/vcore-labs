@@ -17,18 +17,14 @@
     "toggleTheme": "Changer le thème",
     "selectLanguage": "Choisir la langue",
     "themeLight": "Thème clair",
-    "themeDark": "Thème sombre",
-    "selectSkin": "Choisir le style visuel",
-    "editorialProducts": "Produits dans le visuel editorial"
+    "themeDark": "Thème sombre"
   },
   "hero": {
     "brand": "VCore_Labs",
     "headline": "Des produits déjà en production.",
     "subline": "Nous concevons, construisons et publions des apps ciblées — web, mobile et Telegram — avec un stack de prod, pas des slides.",
     "ctaProjects": "Voir les livraisons",
-    "ctaContact": "Lancer un brief",
-    "editorialIssue": "Vol. 01 — En prod",
-    "editorialSpine": "Studio Notes"
+    "ctaContact": "Lancer un brief"
   },
   "projects": {
     "eyebrow": "En production",
@@ -190,19 +186,5 @@
         "text": "Sortie store ou web, monitoring, et une voie claire pour l’itération suivante."
       }
     }
-  },
-  "skins": {
-    "label": "Design",
-    "chrome": "Chrome Grid",
-    "volt": "Volt Offset",
-    "tidal": "Tidal Mist",
-    "print": "Print Shop",
-    "blueprint": "Blueprint",
-    "noir": "Noir Frame",
-    "bauhaus": "Bauhaus",
-    "moss": "Moss Lab",
-    "giant": "Giant Type",
-    "editorial": "Editorial",
-    "spatial": "Spatial 3D"
   }
 }
