@@ -5,7 +5,6 @@ export default function RootPage() {
       <head>
         <meta charSet="utf-8" />
         <meta httpEquiv="refresh" content="0;url=/en/" />
-        <meta name="robots" content="noindex" />
         <link rel="canonical" href="/en/" />
         <title>Stekma Studio</title>
       </head>
