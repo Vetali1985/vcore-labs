@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Telegram Bot & Mobile App Development | VCore_Labs",
+    "title": "Telegram Bot & Mobile App Development | Stekma",
     "description": "We build Telegram bots, mobile apps and web services around the job you still do by hand. See four working products, then describe yours in one sentence."
   },
   "nav": {
@@ -31,7 +31,7 @@
         "kind": "Telegram bot for salons, barbershops and solo pros",
         "situation": "A client wants to book at 11:40 pm and the stylist is asleep",
         "answer": "The bot shows free times, takes the booking and sends the reminder. In the morning the stylist opens a finished schedule.",
-        "metaTitle": "Telegram Booking Bot for Salons | VCore_Labs",
+        "metaTitle": "Telegram Booking Bot for Salons | Stekma",
         "metaDescription": "A Telegram booking bot for salons, barbershops and solo pros: online booking, reminders, rescheduling, a daily schedule and owner reports. Try the demo.",
         "body": "The client opens the bot and picks a service, a stylist and a time. The stylist is notified about every booking and cancellation. The owner manages services, the team and reports. The same bot looks different for a nail studio and a barbershop, because we fit the design to the business.",
         "features": [
@@ -51,7 +51,7 @@
         "kind": "Web service and iPhone app",
         "situation": "The menu is already printed and now the link has changed",
         "answer": "Change the address in the app and the printed code keeps working. Nothing goes back to the printer.",
-        "metaTitle": "Dynamic QR Codes You Can Edit Later | VCore_Labs",
+        "metaTitle": "Dynamic QR Codes You Can Edit Later | Stekma",
         "metaDescription": "QR Platform makes QR codes whose link you can change after printing. Scan statistics, WiFi, business cards and PDF. On the web and the App Store.",
         "body": "QR Platform makes codes for links, WiFi, contact cards, PDF files and images. You can change where a code leads after it is printed, and see how many people scanned it. It runs in the browser and on iPhone, with free and paid plans.",
         "features": [
@@ -70,7 +70,7 @@
         "kind": "iPhone app with built-in AI",
         "situation": "It has sat in a box for a month because nobody wrote the listing",
         "answer": "Photograph the item and get text ready for eBay, Etsy or Amazon: title, description, tags and a price estimate.",
-        "metaTitle": "AI Listings from Photos for eBay & Etsy | VCore_Labs",
+        "metaTitle": "AI Listings from Photos for eBay & Etsy | Stekma",
         "metaDescription": "SnapDone writes a marketplace listing from a product photo: title, category, description, tags, condition and a price estimate for eBay, Etsy or Amazon.",
         "body": "SnapDone recognizes the item in the photo and drafts a listing for the marketplace you pick. The seller checks the facts, copies one field or the whole text and pastes it where they sell. The price is an AI estimate, not data from completed sales.",
         "features": [
@@ -89,7 +89,7 @@
         "kind": "Telegram Mini App for teams",
         "situation": "The projector broke and nobody knows who to tell",
         "answer": "Anyone files a request inside Telegram, a worker picks it up, and the admin sees what is open and what is done.",
-        "metaTitle": "Team Requests & Tasks in Telegram | VCore_Labs",
+        "metaTitle": "Team Requests & Tasks in Telegram | Stekma",
         "metaDescription": "Task Hub keeps team requests and tasks inside Telegram: member, worker and admin roles, notifications, statistics and CSV or Excel export.",
         "body": "A member describes the problem and picks a place and a category. A worker taps “Take in progress” and closes the task when it is done. The admin sees everything, with statistics. There is no separate program to install: it all opens in Telegram.",
         "features": [
@@ -146,7 +146,7 @@
   },
   "about": {
     "title": "Who we are",
-    "text": "VCore_Labs is a small studio. All four products on this page are ours: we came up with them, built them, released them and keep them running. So we know what happens after launch."
+    "text": "Stekma is a small studio. All four products on this page are ours: we came up with them, built them, released them and keep them running. So we know what happens after launch."
   },
   "contact": {
     "title": "What eats your time?",

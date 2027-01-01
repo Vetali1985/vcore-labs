@@ -15,7 +15,7 @@ export function SiteNav() {
         <Link href="/" className="brand">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/apple-touch-icon.png" alt="" width={32} height={32} />
-          VCore_Labs
+          Stekma
         </Link>
         <div className="nav-links">
           {links.map((key) => (

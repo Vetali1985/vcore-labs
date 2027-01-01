@@ -11,9 +11,9 @@ export function SiteFooter() {
     <footer className="footer">
       <div className="wrap footer-row">
         <div>
-          <p className="brand">VCore_Labs</p>
+          <p className="brand">Stekma</p>
           <p>{t("tagline")}</p>
-          <p>© {new Date().getFullYear()} VCore_Labs</p>
+          <p>© {new Date().getFullYear()} Stekma</p>
         </div>
         <ul>
           {projectIds.map((id) => (

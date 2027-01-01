@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Sviluppo di bot Telegram e app | VCore_Labs",
+    "title": "Sviluppo di bot Telegram e app | Stekma",
     "description": "Creiamo bot Telegram, app mobili e servizi web per ciò che fai ancora a mano. Guarda quattro prodotti funzionanti e descrivi il tuo in una frase."
   },
   "nav": {
@@ -31,7 +31,7 @@
         "kind": "Bot Telegram per saloni, barbieri e professionisti",
         "situation": "Una cliente vuole prenotare alle 23:40 e la parrucchiera dorme già",
         "answer": "Il bot mostra gli orari liberi, prende l'appuntamento e manda il promemoria. Al mattino l'agenda è pronta.",
-        "metaTitle": "Bot Telegram per prenotazioni in salone | VCore_Labs",
+        "metaTitle": "Bot Telegram per prenotazioni in salone | Stekma",
         "metaDescription": "Bot Telegram per salone, barbiere o professionista: prenotazioni online, promemoria, spostamenti, agenda e report per il titolare. Con demo.",
         "body": "Il cliente apre il bot e sceglie servizio, persona e orario. Il professionista riceve una notifica per ogni prenotazione o disdetta. Il titolare gestisce servizi, squadra e report. Lo stesso bot ha un aspetto diverso per un centro unghie e per un barbiere: adattiamo la grafica.",
         "features": [
@@ -51,7 +51,7 @@
         "kind": "Servizio web e app per iPhone",
         "situation": "Il menu è già stampato e adesso il link è cambiato",
         "answer": "Cambi l'indirizzo nell'app e il codice stampato continua a funzionare. Non si ristampa nulla.",
-        "metaTitle": "QR code modificabili dopo la stampa | VCore_Labs",
+        "metaTitle": "QR code modificabili dopo la stampa | Stekma",
         "metaDescription": "QR Platform crea QR code con un link modificabile dopo la stampa. Statistiche, Wi-Fi, biglietti da visita, PDF. Web e App Store.",
         "body": "QR Platform crea codici per link, Wi-Fi, biglietti da visita, PDF e immagini. La destinazione si cambia anche dopo la stampa e le statistiche mostrano quante persone hanno scansionato il codice. Funziona nel browser e su iPhone, con piani gratuiti e a pagamento.",
         "features": [
@@ -70,7 +70,7 @@
         "kind": "App per iPhone con IA",
         "situation": "È in una scatola da un mese perché nessuno scrive l'annuncio",
         "answer": "Fotografi l'oggetto e ricevi il testo per eBay, Etsy o Amazon: titolo, descrizione, tag e prezzo stimato.",
-        "metaTitle": "Annunci da foto per eBay ed Etsy | VCore_Labs",
+        "metaTitle": "Annunci da foto per eBay ed Etsy | Stekma",
         "metaDescription": "SnapDone scrive l'annuncio dalla foto del prodotto: titolo, categoria, descrizione, tag, condizioni e prezzo stimato per eBay, Etsy o Amazon.",
         "body": "SnapDone riconosce l'oggetto nella foto e prepara una bozza per il marketplace scelto. Chi vende controlla i dati, copia un campo o tutto il testo e lo incolla dove vende. Il prezzo è una stima dell'IA, non un dato di vendite concluse.",
         "features": [
@@ -89,7 +89,7 @@
         "kind": "Telegram Mini App per i team",
         "situation": "Il proiettore è rotto e nessuno sa a chi dirlo",
         "answer": "La richiesta nasce dentro Telegram, qualcuno la prende in carico e l'amministratore vede che cosa è aperto e che cosa è chiuso.",
-        "metaTitle": "Richieste e attività del team in Telegram | VCore_Labs",
+        "metaTitle": "Richieste e attività del team in Telegram | Stekma",
         "metaDescription": "Task Hub tiene richieste e attività del team dentro Telegram: ruoli, notifiche, statistiche ed esportazione in CSV o Excel.",
         "body": "Un membro descrive il problema e sceglie luogo e categoria. Un addetto prende in carico l'attività e poi la chiude. L'amministratore vede tutto con le statistiche. Non c'è un programma da installare: si apre tutto in Telegram.",
         "features": [
@@ -146,7 +146,7 @@
   },
   "about": {
     "title": "Chi siamo",
-    "text": "VCore_Labs è un piccolo studio. I quattro prodotti di questa pagina sono nostri: li abbiamo ideati, creati, pubblicati e li manteniamo. Per questo sappiamo che cosa succede dopo il lancio."
+    "text": "Stekma è un piccolo studio. I quattro prodotti di questa pagina sono nostri: li abbiamo ideati, creati, pubblicati e li manteniamo. Per questo sappiamo che cosa succede dopo il lancio."
   },
   "contact": {
     "title": "E a te che cosa ruba tempo?",

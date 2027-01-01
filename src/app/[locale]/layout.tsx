@@ -20,7 +20,7 @@ export function generateStaticParams() {
 }
 
 export const metadata: Metadata = {
-  applicationName: "VCore_Labs",
+  applicationName: "Stekma",
   robots: {
     index: true,
     follow: true,

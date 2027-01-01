@@ -7,12 +7,12 @@ export default function RootPage() {
         <meta httpEquiv="refresh" content="0;url=/en/" />
         <meta name="robots" content="noindex" />
         <link rel="canonical" href="/en/" />
-        <title>VCore_Labs</title>
+        <title>Stekma</title>
       </head>
       <body>
         <p>
           {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
-          <a href="/en/">Continue to VCore_Labs</a>
+          <a href="/en/">Continue to Stekma</a>
         </p>
         <script
           dangerouslySetInnerHTML={{

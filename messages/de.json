@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Telegram-Bots und Apps entwickeln lassen | VCore_Labs",
+    "title": "Telegram-Bots und Apps entwickeln lassen | Stekma",
     "description": "Wir entwickeln Telegram-Bots, mobile Apps und Webdienste für das, was Sie noch von Hand machen. Vier fertige Produkte ansehen, Aufgabe beschreiben."
   },
   "nav": {
@@ -31,7 +31,7 @@
         "kind": "Telegram-Bot für Salons, Barbershops und Selbstständige",
         "situation": "Eine Kundin will um 23:40 Uhr buchen, und die Stylistin schläft schon",
         "answer": "Der Bot zeigt freie Zeiten, nimmt die Buchung an und erinnert an den Termin. Morgens liegt der fertige Tagesplan bereit.",
-        "metaTitle": "Telegram-Buchungsbot für Salons | VCore_Labs",
+        "metaTitle": "Telegram-Buchungsbot für Salons | Stekma",
         "metaDescription": "Telegram-Bot für Salon, Barbershop oder Selbstständige: Online-Buchung, Erinnerungen, Umbuchung, Tagesplan und Berichte. Mit Demo.",
         "body": "Die Kundin öffnet den Bot und wählt Leistung, Person und Uhrzeit. Das Team wird über jede Buchung und Absage benachrichtigt. Die Inhaberin verwaltet Leistungen, Team und Berichte. Derselbe Bot sieht im Nagelstudio anders aus als im Barbershop, denn wir passen das Design an.",
         "features": [
@@ -51,7 +51,7 @@
         "kind": "Webdienst und iPhone-App",
         "situation": "Die Speisekarte ist gedruckt, und jetzt hat sich der Link geändert",
         "answer": "Sie ändern die Adresse in der App, und der gedruckte Code funktioniert weiter. Neu drucken muss niemand.",
-        "metaTitle": "Dynamische QR-Codes nachträglich ändern | VCore_Labs",
+        "metaTitle": "Dynamische QR-Codes nachträglich ändern | Stekma",
         "metaDescription": "QR Platform erstellt QR-Codes, deren Link Sie nach dem Druck ändern können. Scan-Statistik, WLAN, Visitenkarten, PDF. Web und App Store.",
         "body": "QR Platform erstellt Codes für Links, WLAN, Visitenkarten, PDF und Bilder. Das Ziel lässt sich nach dem Druck ändern, und die Statistik zeigt, wie viele Menschen den Code gescannt haben. Läuft im Browser und auf dem iPhone, mit kostenlosem und bezahlten Tarifen.",
         "features": [
@@ -70,7 +70,7 @@
         "kind": "iPhone-App mit KI",
         "situation": "Das Stück liegt seit einem Monat im Karton, weil niemand die Anzeige schreibt",
         "answer": "Sie fotografieren den Artikel und bekommen Text für eBay, Etsy oder Amazon: Titel, Beschreibung, Tags und Preisschätzung.",
-        "metaTitle": "Anzeigen aus Fotos für eBay und Etsy | VCore_Labs",
+        "metaTitle": "Anzeigen aus Fotos für eBay und Etsy | Stekma",
         "metaDescription": "SnapDone schreibt Anzeigen aus einem Produktfoto: Titel, Kategorie, Beschreibung, Tags, Zustand und Preisschätzung für eBay, Etsy oder Amazon.",
         "body": "SnapDone erkennt den Artikel auf dem Foto und entwirft eine Anzeige für den gewählten Marktplatz. Sie prüfen die Angaben, kopieren ein Feld oder den ganzen Text und fügen ihn dort ein, wo Sie verkaufen. Der Preis ist eine KI-Schätzung, keine Auswertung echter Verkäufe.",
         "features": [
@@ -89,7 +89,7 @@
         "kind": "Telegram Mini App für Teams",
         "situation": "Der Beamer ist kaputt, und niemand weiß, wem man das sagt",
         "answer": "Die Meldung entsteht direkt in Telegram, jemand übernimmt sie, und die Verwaltung sieht, was offen und was erledigt ist.",
-        "metaTitle": "Aufgaben und Meldungen in Telegram | VCore_Labs",
+        "metaTitle": "Aufgaben und Meldungen in Telegram | Stekma",
         "metaDescription": "Task Hub hält Meldungen und Aufgaben des Teams in Telegram: Rollen, Benachrichtigungen, Statistik und Export nach CSV oder Excel.",
         "body": "Jemand beschreibt das Problem und wählt Ort und Kategorie. Eine ausführende Person übernimmt die Aufgabe und schließt sie danach ab. Die Verwaltung sieht alles samt Statistik. Ein eigenes Programm braucht es nicht: Alles öffnet sich in Telegram.",
         "features": [
@@ -146,7 +146,7 @@
   },
   "about": {
     "title": "Wer wir sind",
-    "text": "VCore_Labs ist ein kleines Studio. Alle vier Produkte auf dieser Seite sind unsere eigenen: selbst erdacht, gebaut, veröffentlicht und gepflegt. Deshalb wissen wir, was nach dem Start passiert."
+    "text": "Stekma ist ein kleines Studio. Alle vier Produkte auf dieser Seite sind unsere eigenen: selbst erdacht, gebaut, veröffentlicht und gepflegt. Deshalb wissen wir, was nach dem Start passiert."
   },
   "contact": {
     "title": "Was kostet Sie Zeit?",

@@ -1,6 +1,6 @@
-# VCore_Labs
+# Stekma
 
-Сайт студии VCore_Labs (Next.js static export, 7 языков). Правила дизайна и SEO: `design-system/MASTER.md`.
+Сайт студии Stekma (Next.js static export, 7 языков). Правила дизайна и SEO: `design-system/MASTER.md`.
 
 ## Локальный запуск
 
