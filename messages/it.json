@@ -1,163 +1,172 @@
 {
   "meta": {
-    "title": "VCore_Labs — studio di product engineering",
-    "description": "VCore_Labs realizza prodotti digitali mirati: piattaforme QR, workflow Telegram e strumenti commerce con AI."
+    "title": "Sviluppo di bot Telegram e app | VCore_Labs",
+    "description": "Creiamo bot Telegram, app mobili e servizi web per ciò che fai ancora a mano. Guarda quattro prodotti funzionanti e descrivi il tuo in una frase."
   },
   "nav": {
-    "projects": "Progetti",
-    "about": "Chi siamo",
-    "craft": "Approccio",
-    "contact": "Contatti",
-    "openMenu": "Apri menu",
-    "closeMenu": "Chiudi menu",
-    "process": "Processo"
+    "work": "Lavori",
+    "services": "Servizi",
+    "process": "Come funziona",
+    "contact": "Contatti"
   },
   "a11y": {
     "skipToContent": "Vai al contenuto",
     "toggleTheme": "Cambia tema",
-    "selectLanguage": "Seleziona lingua",
-    "themeLight": "Tema chiaro",
-    "themeDark": "Tema scuro"
+    "selectLanguage": "Scegli la lingua",
+    "primaryNav": "Navigazione principale"
   },
   "hero": {
-    "brand": "VCore_Labs",
-    "headline": "Prodotti che funzionano già.",
-    "subline": "Progettiamo, costruiamo e rilasciamo app mirate — web, mobile e Telegram — con stack di produzione, non slide.",
-    "ctaProjects": "Vedi i rilasci",
-    "ctaContact": "Avvia un brief"
+    "title": "Creiamo il bot o l'app che sostituisce ciò che fai ancora a mano",
+    "text": "Scrivici in una frase che cosa ti ruba tempo. Qui sotto ci sono quattro situazioni così e i prodotti che ne sono nati.",
+    "label": "Che cosa fai a mano?",
+    "placeholder": "Segno gli appuntamenti su un quaderno e perdo le pagine",
+    "send": "Invia su Telegram",
+    "hint": "Si apre una chat con il tuo testo. L'invio lo fai tu."
   },
   "projects": {
-    "eyebrow": "In produzione",
-    "title": "Tre prodotti in produzione",
-    "metaStack": "Consegna full-stack",
+    "more": "Scopri: {name}",
     "items": {
-      "qr": {
-        "name": "QR Code Studio",
-        "tagline": "Crea, brandizza e misura QR su web, API e mobile.",
-        "blurb": "Codici dinamici, analytics, abbonamenti e lavoro di team in un'unica piattaforma.",
-        "overview": "QR Code Studio è la piattaforma per team che servono esperienze QR brandizzate e misurabili — dalla campagna singola al lavoro di squadra.",
-        "highlight": "Web + API + mobile in un'unica superficie prodotto.",
+      "booking": {
+        "name": "Bot prenotazioni",
+        "kind": "Bot Telegram per saloni, barbieri e professionisti",
+        "situation": "Una cliente vuole prenotare alle 23:40 e la parrucchiera dorme già",
+        "answer": "Il bot mostra gli orari liberi, prende l'appuntamento e manda il promemoria. Al mattino l'agenda è pronta.",
+        "metaTitle": "Bot Telegram per prenotazioni in salone | VCore_Labs",
+        "metaDescription": "Bot Telegram per salone, barbiere o professionista: prenotazioni online, promemoria, spostamenti, agenda e report per il titolare. Con demo.",
+        "body": "Il cliente apre il bot e sceglie servizio, persona e orario. Il professionista riceve una notifica per ogni prenotazione o disdetta. Il titolare gestisce servizi, squadra e report. Lo stesso bot ha un aspetto diverso per un centro unghie e per un barbiere: adattiamo la grafica.",
         "features": [
-          "Otto tipi di QR: URL, Wi-Fi, vCard, PDF, link app e altro",
-          "Codici dinamici con storico versioni e aggiornamento contenuti",
-          "Analytics di scansione: device, geo, timeline",
-          "Piani di abbonamento con Stripe e Paddle"
+          "Prenotare, spostare e disdire senza telefonare",
+          "Promemoria con pulsanti per confermare o spostare",
+          "Schermate separate per cliente, professionista, admin e titolare",
+          "Più di venti stili già pronti"
+        ],
+        "shots": [
+          "Scelta del servizio in salone",
+          "Lo stesso bot per un barbiere",
+          "La giornata del professionista"
         ]
       },
-      "taskhub": {
-        "name": "Task Hub",
-        "tagline": "Mini App Telegram per ruoli, task e notifiche in chat.",
-        "blurb": "I partecipanti creano il lavoro; admin e assegnatari lo avanzano — senza uscire da Telegram.",
-        "overview": "Task Hub trasforma Telegram in uno spazio operativo: crea task nella Mini App, instradali per ruolo e riporta gli stati in chat.",
-        "highlight": "Pensato per team già su Telegram.",
+      "qr": {
+        "name": "QR Platform",
+        "kind": "Servizio web e app per iPhone",
+        "situation": "Il menu è già stampato e adesso il link è cambiato",
+        "answer": "Cambi l'indirizzo nell'app e il codice stampato continua a funzionare. Non si ristampa nulla.",
+        "metaTitle": "QR code modificabili dopo la stampa | VCore_Labs",
+        "metaDescription": "QR Platform crea QR code con un link modificabile dopo la stampa. Statistiche, Wi-Fi, biglietti da visita, PDF. Web e App Store.",
+        "body": "QR Platform crea codici per link, Wi-Fi, biglietti da visita, PDF e immagini. La destinazione si cambia anche dopo la stampa e le statistiche mostrano quante persone hanno scansionato il codice. Funziona nel browser e su iPhone, con piani gratuiti e a pagamento.",
         "features": [
-          "Flussi per ruolo: partecipanti, admin, assegnatari",
-          "Creazione task nella Mini App — non con comandi chat",
-          "Notifiche bot con deep link al hub",
-          "Storage Supabase, backend Express e grammY"
+          "Cambiare il link senza ristampare",
+          "Statistiche di scansione per ogni codice",
+          "Colori e logo del tuo marchio",
+          "Codici per Wi-Fi, biglietti da visita, PDF, immagini e testo"
+        ],
+        "shots": [
+          "Scheda di un QR code",
+          "Statistiche di scansione"
         ]
       },
       "snapdone": {
         "name": "SnapDone",
-        "tagline": "Annunci marketplace generati da foto prodotto con AI.",
-        "blurb": "Titoli, descrizioni, tag e range di prezzo per eBay, Etsy e Amazon.",
-        "overview": "SnapDone aiuta i venditori a trasformare foto prodotto in bozze di annuncio: scatta, analizza e ricevi testo strutturato con stima di prezzo.",
-        "highlight": "Dalla foto alla bozza listing in un passaggio.",
+        "kind": "App per iPhone con IA",
+        "situation": "È in una scatola da un mese perché nessuno scrive l'annuncio",
+        "answer": "Fotografi l'oggetto e ricevi il testo per eBay, Etsy o Amazon: titolo, descrizione, tag e prezzo stimato.",
+        "metaTitle": "Annunci da foto per eBay ed Etsy | VCore_Labs",
+        "metaDescription": "SnapDone scrive l'annuncio dalla foto del prodotto: titolo, categoria, descrizione, tag, condizioni e prezzo stimato per eBay, Etsy o Amazon.",
+        "body": "SnapDone riconosce l'oggetto nella foto e prepara una bozza per il marketplace scelto. Chi vende controlla i dati, copia un campo o tutto il testo e lo incolla dove vende. Il prezzo è una stima dell'IA, non un dato di vendite concluse.",
         "features": [
-          "Pipeline vision OpenAI via Supabase Edge Functions",
-          "Formati listing per eBay, Etsy e Amazon",
-          "Quote e entitlement con RevenueCat",
-          "Auth, cronologia e profilo su Supabase"
+          "Titolo, categoria, descrizione, tag e condizioni dalla foto",
+          "Testo distinto per eBay, Etsy e Amazon",
+          "Cronologia degli annunci",
+          "App in sei lingue"
+        ],
+        "shots": [
+          "Annuncio dalla foto di una borsa",
+          "Prezzo, condizioni e copia"
+        ]
+      },
+      "taskhub": {
+        "name": "Task Hub",
+        "kind": "Telegram Mini App per i team",
+        "situation": "Il proiettore è rotto e nessuno sa a chi dirlo",
+        "answer": "La richiesta nasce dentro Telegram, qualcuno la prende in carico e l'amministratore vede che cosa è aperto e che cosa è chiuso.",
+        "metaTitle": "Richieste e attività del team in Telegram | VCore_Labs",
+        "metaDescription": "Task Hub tiene richieste e attività del team dentro Telegram: ruoli, notifiche, statistiche ed esportazione in CSV o Excel.",
+        "body": "Un membro descrive il problema e sceglie luogo e categoria. Un addetto prende in carico l'attività e poi la chiude. L'amministratore vede tutto con le statistiche. Non c'è un programma da installare: si apre tutto in Telegram.",
+        "features": [
+          "Tre ruoli, ognuno con le sue schermate",
+          "Notifiche del bot sulle nuove attività",
+          "Luoghi e categorie personalizzati",
+          "Statistiche con esportazione in CSV ed Excel"
+        ],
+        "shots": [
+          "La schermata dell'amministratore",
+          "La schermata dell'addetto"
         ]
       }
-    },
-    "detail": {
-      "back": "Torna allo studio",
-      "stack": "Stack",
-      "featuresTitle": "Capacità",
-      "cta": "Parliamone di un prodotto simile",
-      "open": "Apri",
-      "linksTitle": "Apri il prodotto",
-      "comingSoon": "Presto",
-      "links": {
-        "website": "Sito web",
-        "appStore": "App Store",
-        "googlePlay": "Google Play",
-        "telegram": "Apri in Telegram"
+    }
+  },
+  "services": {
+    "title": "Che cosa possiamo creare per te",
+    "rows": {
+      "bots": {
+        "title": "Bot e Mini App per Telegram",
+        "text": "Prenotazioni, richieste, notifiche, pagamenti. Il cliente non installa nulla."
       },
-      "galleryTitle": "Schermate",
-      "openImage": "Apri immagine",
-      "closeImage": "Chiudi immagine",
-      "prevImage": "Immagine precedente",
-      "nextImage": "Immagine successiva"
+      "mobile": {
+        "title": "App mobili",
+        "text": "Dalla prima schermata alla pubblicazione su App Store, con accesso e abbonamenti."
+      },
+      "web": {
+        "title": "Servizi web",
+        "text": "Area utente, database, piani e pagamento con carta."
+      },
+      "ai": {
+        "title": "IA dentro il prodotto",
+        "text": "Riconoscere una foto, scrivere un testo, compilare un modulo al posto tuo."
+      }
+    },
+    "examples": "Esempio:"
+  },
+  "process": {
+    "title": "Come funziona",
+    "steps": {
+      "one": {
+        "title": "Scrivi una frase",
+        "text": "Facciamo domande e diciamo con franchezza se un'app non serve."
+      },
+      "two": {
+        "title": "Premi i pulsanti",
+        "text": "Prima mostriamo una parte funzionante da provare sul tuo telefono."
+      },
+      "three": {
+        "title": "Pubblichiamo",
+        "text": "Telegram, App Store o web. Poi sistemiamo ciò che mette davvero in difficoltà le persone."
+      }
     }
   },
   "about": {
-    "eyebrow": "Chi siamo",
-    "title": "Noi — VCore_Labs",
-    "text": "Un piccolo studio di prodotto senza strati inutili: un solo ciclo — dall'idea all'utente reale. Non facciamo presentazioni per le presentazioni — ogni prodotto va in produzione, trova i primi utenti e evolve sul feedback, non su una roadmap di carta.",
-    "items": {
-      "path": {
-        "title": "Percorso",
-        "text": "Abbiamo iniziato con lavori diversi e codice nel tempo libero — poi abbiamo capito che i prodotti chiedono attenzione piena, non un'ora la sera. Quindi siamo passati allo sviluppo a tempo pieno: ora è il lavoro principale, non un side project.",
-        "tags": {
-          "fullTime": "Full-time",
-          "ownProducts": "Prodotti propri",
-          "noSide": "Niente side project"
-        }
-      },
-      "approach": {
-        "title": "Approccio",
-        "text": "Il focus batte le feature. Un prodotto — un problema chiaro, scope sfocato al minimo. Prima una release che funziona, poi iterazioni sui dati: ciò che le persone usano davvero, non ciò che sembra logico.",
-        "tags": {
-          "oneProblem": "Un problema",
-          "shipFirst": "Prima ship",
-          "iterateData": "Iterare sui dati"
-        }
-      },
-      "stack": {
-        "title": "Stack",
-        "text": "Ricavato dai prodotti in produzione: React ed Expo per web e mobile, Express/Node per le API, MongoDB in QR Code Studio, Supabase + Edge Functions in Task Hub e SnapDone, grammY per le Telegram Mini Apps, OpenAI Vision per i listing. Monetizzazione con Stripe, Paddle e RevenueCat. Lo stesso stack che gira sui release vivi — non sulle demo."
-      }
-    }
-  },
-  "craft": {
-    "eyebrow": "Come costruiamo",
-    "title": "Craft modulare, ownership chiara",
-    "items": {
-      "web": {
-        "title": "Piattaforme web",
-        "text": "UI di prodotto responsive, API tipizzate e flussi misurabili."
-      },
-      "mobile": {
-        "title": "App mobile",
-        "text": "Release Expo e React Native pronte per store e monetizzazione."
-      },
-      "telegram": {
-        "title": "Superfici Telegram",
-        "text": "Bot e Mini App dove i team lavorano già."
-      },
-      "ai": {
-        "title": "AI applicata",
-        "text": "Pipeline pratiche — vision, copy e automazione con guardrail."
-      }
-    }
+    "title": "Chi siamo",
+    "text": "VCore_Labs è un piccolo studio. I quattro prodotti di questa pagina sono nostri: li abbiamo ideati, creati, pubblicati e li manteniamo. Per questo sappiamo che cosa succede dopo il lancio."
   },
   "contact": {
-    "eyebrow": "Contatti",
-    "title": "Raccontaci cosa vuoi rilasciare",
-    "text": "Un brief breve: job del prodotto, audience, piattaforme e tempi. Rispondiamo con uno scope e il passo successivo.",
-    "note": "Di solito rispondiamo entro un giorno lavorativo.",
-    "emailLabel": "Email",
-    "email": "vcorelabsstudio@gmail.com",
-    "telegramLabel": "Telegram",
-    "telegram": "@VcoreLabs",
-    "emailCta": "Scrivi una email",
-    "telegramCta": "Scrivi su Telegram"
+    "title": "E a te che cosa ruba tempo?",
+    "text": "Di solito rispondiamo entro un giorno lavorativo.",
+    "emailCta": "Oppure via e-mail"
+  },
+  "detail": {
+    "back": "Tutti i lavori",
+    "features": "Che cosa fa",
+    "stack": "Realizzato con",
+    "links": "Provalo",
+    "others": "Altri lavori",
+    "linkLabels": {
+      "website": "Sito web",
+      "appStore": "App Store",
+      "telegram": "Apri in Telegram"
+    }
   },
   "footer": {
-    "rights": "VCore_Labs. Tutti i diritti riservati.",
-    "tagline": "Studio di engineering"
+    "tagline": "Studio di sviluppo di bot e app"
   },
   "localeNames": {
     "en": "English",
@@ -167,24 +176,5 @@
     "it": "Italiano",
     "es": "Español",
     "de": "Deutsch"
-  },
-  "process": {
-    "eyebrow": "Processo",
-    "title": "Dal brief al rilascio",
-    "text": "Un ciclo breve: chiudere lo scope, consegnare uno slice funzionante, poi irrigidire per la produzione.",
-    "steps": {
-      "scope": {
-        "title": "Scope",
-        "text": "Un solo job di prodotto, vincoli e metriche — niente backlog che si espande."
-      },
-      "build": {
-        "title": "Build",
-        "text": "Slice verticali cliccabili: UI, API, dati e auth avanzano insieme."
-      },
-      "ship": {
-        "title": "Ship",
-        "text": "Rilascio su store o web, monitoring e un percorso chiaro per l’iterazione successiva."
-      }
-    }
   }
 }

@@ -1,163 +1,172 @@
 {
   "meta": {
-    "title": "VCore_Labs — studio d'ingénierie produit",
-    "description": "VCore_Labs livre des produits numériques ciblés : plateformes QR, workflows Telegram et outils commerce assistés par l'IA."
+    "title": "Création de bots Telegram et d'applications | VCore_Labs",
+    "description": "Nous créons des bots Telegram, des applications mobiles et des services web pour ce que vous faites encore à la main. Voyez quatre produits en service."
   },
   "nav": {
-    "projects": "Projets",
-    "about": "À propos",
-    "craft": "Savoir-faire",
-    "contact": "Contact",
-    "openMenu": "Ouvrir le menu",
-    "closeMenu": "Fermer le menu",
-    "process": "Processus"
+    "work": "Réalisations",
+    "services": "Services",
+    "process": "Déroulement",
+    "contact": "Contact"
   },
   "a11y": {
     "skipToContent": "Aller au contenu",
-    "toggleTheme": "Changer le thème",
+    "toggleTheme": "Changer de thème",
     "selectLanguage": "Choisir la langue",
-    "themeLight": "Thème clair",
-    "themeDark": "Thème sombre"
+    "primaryNav": "Navigation principale"
   },
   "hero": {
-    "brand": "VCore_Labs",
-    "headline": "Des produits déjà en production.",
-    "subline": "Nous concevons, construisons et publions des apps ciblées — web, mobile et Telegram — avec un stack de prod, pas des slides.",
-    "ctaProjects": "Voir les livraisons",
-    "ctaContact": "Lancer un brief"
+    "title": "Nous créons le bot ou l'application qui remplace ce que vous faites encore à la main",
+    "text": "Dites-nous en une phrase ce qui vous prend du temps. Voici quatre situations de ce genre et les produits qui en sont nés.",
+    "label": "Que faites-vous à la main ?",
+    "placeholder": "Je note les rendez-vous dans un cahier et je perds des pages",
+    "send": "Envoyer sur Telegram",
+    "hint": "Une conversation s'ouvre avec votre texte. C'est vous qui l'envoyez."
   },
   "projects": {
-    "eyebrow": "En production",
-    "title": "Trois produits en production",
-    "metaStack": "Livraison full-stack",
+    "more": "En savoir plus : {name}",
     "items": {
-      "qr": {
-        "name": "QR Code Studio",
-        "tagline": "Créer, brandir et mesurer des QR sur le web, l'API et le mobile.",
-        "blurb": "Codes dynamiques, analytics, abonnements et travail d'équipe sur une seule plateforme.",
-        "overview": "QR Code Studio est une plateforme pour les équipes qui ont besoin d'expériences QR brandées et mesurables — de la campagne unique à l'échelle équipe.",
-        "highlight": "Web + API + mobile sur une même surface produit.",
+      "booking": {
+        "name": "Bot de réservation",
+        "kind": "Bot Telegram pour salons, barbiers et indépendants",
+        "situation": "Une cliente veut réserver à 23 h 40 et la coiffeuse dort déjà",
+        "answer": "Le bot affiche les créneaux libres, prend le rendez-vous et envoie le rappel. Le matin, le planning est prêt.",
+        "metaTitle": "Bot de réservation Telegram pour salons | VCore_Labs",
+        "metaDescription": "Bot Telegram pour salon, barbier ou indépendant : réservation en ligne, rappels, report, planning du jour et rapports. Démo disponible.",
+        "body": "La cliente ouvre le bot et choisit une prestation, une personne et une heure. Le professionnel est averti de chaque réservation ou annulation. Le gérant suit les prestations, l'équipe et les rapports. Le même bot change d'allure entre une onglerie et un barbier : nous adaptons le design.",
         "features": [
-          "Huit types de QR : URL, Wi-Fi, vCard, PDF, liens d'apps et plus",
-          "Codes dynamiques avec historique et mise à jour du contenu",
-          "Analytics de scan : appareil, géo, chronologie",
-          "Plans d'abonnement via Stripe et Paddle"
+          "Réserver, reporter et annuler sans appeler",
+          "Rappels avec boutons pour confirmer ou reporter",
+          "Des écrans distincts pour client, professionnel, admin et gérant",
+          "Plus de vingt styles prêts à l'emploi"
+        ],
+        "shots": [
+          "Choix d'une prestation au salon",
+          "Le même bot pour un barbier",
+          "La journée du professionnel"
         ]
       },
-      "taskhub": {
-        "name": "Task Hub",
-        "tagline": "Mini App Telegram pour rôles, tâches et notifications dans le chat.",
-        "blurb": "Les participants créent le travail ; admins et assignés le font avancer — sans quitter Telegram.",
-        "overview": "Task Hub transforme Telegram en espace opérationnel : créer des tâches dans une Mini App, les router par rôle, et renvoyer les statuts dans le chat.",
-        "highlight": "Conçu pour les équipes déjà dans Telegram.",
+      "qr": {
+        "name": "QR Platform",
+        "kind": "Service web et application iPhone",
+        "situation": "Le menu est déjà imprimé et le lien vient de changer",
+        "answer": "Vous modifiez l'adresse dans l'application et le code imprimé continue de fonctionner. Rien à réimprimer.",
+        "metaTitle": "QR codes modifiables après impression | VCore_Labs",
+        "metaDescription": "QR Platform crée des QR codes dont le lien se modifie après impression. Statistiques, Wi-Fi, cartes de visite, PDF. Web et App Store.",
+        "body": "QR Platform crée des codes pour liens, Wi-Fi, cartes de visite, PDF et images. La destination se modifie après impression et les statistiques montrent combien de personnes ont scanné le code. Disponible dans le navigateur et sur iPhone, avec des offres gratuite et payantes.",
         "features": [
-          "Flux par rôles : participants, admins, assignés",
-          "Création de tâches dans la Mini App — pas via commandes chat",
-          "Notifications bot avec liens profonds vers le hub",
-          "Stockage Supabase, backend Express et grammY"
+          "Changer le lien sans réimprimer",
+          "Statistiques de scan pour chaque code",
+          "Couleurs et logo de votre marque",
+          "Codes pour Wi-Fi, cartes de visite, PDF, images et texte"
+        ],
+        "shots": [
+          "Fiche d'un QR code",
+          "Statistiques de scan"
         ]
       },
       "snapdone": {
         "name": "SnapDone",
-        "tagline": "Annonces marketplace générées à partir de photos produit par IA.",
-        "blurb": "Titres, descriptions, tags et fourchettes de prix pour eBay, Etsy et Amazon.",
-        "overview": "SnapDone aide les vendeurs à transformer des photos produit en annonces prêtes pour les marketplaces : capturer, analyser, recevoir un texte structuré avec fourchette de prix.",
-        "highlight": "De la photo au brouillon d'annonce en un passage.",
+        "kind": "Application iPhone avec IA",
+        "situation": "L'objet dort dans un carton depuis un mois, faute d'annonce",
+        "answer": "Photographiez l'objet et recevez un texte prêt pour eBay, Etsy ou Amazon : titre, description, tags et prix estimé.",
+        "metaTitle": "Annonces eBay et Etsy à partir d'une photo | VCore_Labs",
+        "metaDescription": "SnapDone rédige une annonce à partir d'une photo : titre, catégorie, description, tags, état et prix estimé pour eBay, Etsy ou Amazon.",
+        "body": "SnapDone reconnaît l'objet sur la photo et prépare un brouillon pour la place de marché choisie. Le vendeur vérifie les faits, copie un champ ou tout le texte et le colle là où il vend. Le prix est une estimation de l'IA, pas une donnée de ventes réelles.",
         "features": [
-          "Pipeline vision OpenAI via Supabase Edge Functions",
-          "Formats d'annonce pour eBay, Etsy et Amazon",
-          "Quotas et entitlements via RevenueCat",
-          "Auth, historique et profil sur Supabase"
+          "Titre, catégorie, description, tags et état d'après la photo",
+          "Un texte distinct pour eBay, Etsy et Amazon",
+          "Historique des annonces",
+          "Application en six langues"
+        ],
+        "shots": [
+          "Annonce tirée de la photo d'un sac",
+          "Prix, état et copie"
+        ]
+      },
+      "taskhub": {
+        "name": "Task Hub",
+        "kind": "Telegram Mini App pour les équipes",
+        "situation": "Le projecteur est en panne et personne ne sait à qui le dire",
+        "answer": "La demande se crée dans Telegram, quelqu'un la prend en charge et l'administrateur voit ce qui est ouvert ou terminé.",
+        "metaTitle": "Demandes et tâches d'équipe dans Telegram | VCore_Labs",
+        "metaDescription": "Task Hub garde les demandes et tâches de l'équipe dans Telegram : rôles, notifications, statistiques et export CSV ou Excel.",
+        "body": "Un membre décrit le problème et choisit un lieu et une catégorie. Un exécutant prend la tâche en charge, puis la clôture. L'administrateur voit l'ensemble avec les statistiques. Aucun logiciel à installer : tout s'ouvre dans Telegram.",
+        "features": [
+          "Trois rôles, chacun avec ses écrans",
+          "Notifications du bot pour les nouvelles tâches",
+          "Vos propres lieux et catégories",
+          "Statistiques avec export CSV et Excel"
+        ],
+        "shots": [
+          "L'écran de l'administrateur",
+          "L'écran de l'exécutant"
         ]
       }
-    },
-    "detail": {
-      "back": "Retour au studio",
-      "stack": "Stack",
-      "featuresTitle": "Capacités",
-      "cta": "Discuter d'un projet similaire",
-      "open": "Ouvrir",
-      "linksTitle": "Accéder au produit",
-      "comingSoon": "Bientôt",
-      "links": {
-        "website": "Site web",
-        "appStore": "App Store",
-        "googlePlay": "Google Play",
-        "telegram": "Ouvrir dans Telegram"
+    }
+  },
+  "services": {
+    "title": "Ce que nous pouvons créer pour vous",
+    "rows": {
+      "bots": {
+        "title": "Bots et Mini Apps Telegram",
+        "text": "Réservations, demandes, notifications, paiement. Vos clients n'installent rien."
       },
-      "galleryTitle": "Captures",
-      "openImage": "Ouvrir l'image",
-      "closeImage": "Fermer l'image",
-      "prevImage": "Image précédente",
-      "nextImage": "Image suivante"
+      "mobile": {
+        "title": "Applications mobiles",
+        "text": "Du premier écran à la publication sur l'App Store, avec connexion et abonnements."
+      },
+      "web": {
+        "title": "Services web",
+        "text": "Espace client, base de données, offres et paiement par carte."
+      },
+      "ai": {
+        "title": "L'IA dans un produit",
+        "text": "Reconnaître une photo, rédiger un texte, remplir un formulaire à votre place."
+      }
+    },
+    "examples": "Exemple :"
+  },
+  "process": {
+    "title": "Comment ça se passe",
+    "steps": {
+      "one": {
+        "title": "Vous écrivez une phrase",
+        "text": "Nous posons des questions et disons franchement si une application est inutile."
+      },
+      "two": {
+        "title": "Vous appuyez sur les boutons",
+        "text": "Nous montrons d'abord une partie qui marche, à essayer sur votre téléphone."
+      },
+      "three": {
+        "title": "Nous lançons",
+        "text": "Telegram, App Store ou web. Ensuite, nous corrigeons ce qui gêne vraiment les gens."
+      }
     }
   },
   "about": {
-    "eyebrow": "À propos",
-    "title": "Nous — VCore_Labs",
-    "text": "Un petit studio produit sans couches inutiles : une seule boucle — de l'idée à un vrai utilisateur. Nous ne faisons pas de présentations pour le plaisir — chaque produit part en production, trouve ses premiers utilisateurs et évolue grâce au feedback, pas grâce à une roadmap sur papier.",
-    "items": {
-      "path": {
-        "title": "Parcours",
-        "text": "Nous avons commencé avec des jobs différents et du code le soir — puis compris que les produits demandent une attention totale, pas une heure en fin de journée. Alors nous sommes passés à plein temps : c'est désormais le travail principal, pas un projet annexe.",
-        "tags": {
-          "fullTime": "Full-time",
-          "ownProducts": "Nos produits",
-          "noSide": "Pas un side project"
-        }
-      },
-      "approach": {
-        "title": "Approche",
-        "text": "Le focus bat les features. Un produit — un problème clair, un scope flou au minimum. D'abord une release qui marche, puis des itérations sur les données : ce que les gens utilisent vraiment, pas ce qui semble logique.",
-        "tags": {
-          "oneProblem": "Un problème",
-          "shipFirst": "Ship d'abord",
-          "iterateData": "Itérer sur les data"
-        }
-      },
-      "stack": {
-        "title": "Stack",
-        "text": "Issu des produits en production : React et Expo pour le web et le mobile, Express/Node pour les API, MongoDB dans QR Code Studio, Supabase + Edge Functions dans Task Hub et SnapDone, grammY pour les Telegram Mini Apps, OpenAI Vision pour les listings. Monetisation via Stripe, Paddle et RevenueCat. Le même stack qui fait tourner de vrais releases — pas des démos."
-      }
-    }
-  },
-  "craft": {
-    "eyebrow": "Comment nous construisons",
-    "title": "Craft modulaire, responsabilité claire",
-    "items": {
-      "web": {
-        "title": "Plateformes web",
-        "text": "UI produit responsive, API typées et parcours mesurables."
-      },
-      "mobile": {
-        "title": "Apps mobiles",
-        "text": "Releases Expo et React Native prêtes pour les stores et la monétisation."
-      },
-      "telegram": {
-        "title": "Surfaces Telegram",
-        "text": "Bots et Mini Apps là où les équipes travaillent déjà."
-      },
-      "ai": {
-        "title": "IA appliquée",
-        "text": "Pipelines concrets — vision, copy et automatisation avec garde-fous."
-      }
-    }
+    "title": "Qui nous sommes",
+    "text": "VCore_Labs est un petit studio. Les quatre produits de cette page sont les nôtres : nous les avons imaginés, créés, publiés et nous les maintenons. Nous savons donc ce qui arrive après le lancement."
   },
   "contact": {
-    "eyebrow": "Contact",
-    "title": "Dites-nous ce que vous voulez livrer",
-    "text": "Un brief court : job produit, audience, plateformes et délai. Nous répondons avec un cadrage et la suite.",
-    "note": "Réponse habituelle sous un jour ouvré.",
-    "emailLabel": "Email",
-    "email": "vcorelabsstudio@gmail.com",
-    "telegramLabel": "Telegram",
-    "telegram": "@VcoreLabs",
-    "emailCta": "Écrire un email",
-    "telegramCta": "Écrire sur Telegram"
+    "title": "Et vous, qu'est-ce qui vous prend du temps ?",
+    "text": "Nous répondons en général sous un jour ouvré.",
+    "emailCta": "Ou par e-mail"
+  },
+  "detail": {
+    "back": "Toutes les réalisations",
+    "features": "Ce qu'il fait",
+    "stack": "Conçu avec",
+    "links": "Essayer",
+    "others": "Autres réalisations",
+    "linkLabels": {
+      "website": "Site web",
+      "appStore": "App Store",
+      "telegram": "Ouvrir dans Telegram"
+    }
   },
   "footer": {
-    "rights": "VCore_Labs. Tous droits réservés.",
-    "tagline": "Studio d'ingénierie"
+    "tagline": "Studio de création de bots et d'applications"
   },
   "localeNames": {
     "en": "English",
@@ -167,24 +176,5 @@
     "it": "Italiano",
     "es": "Español",
     "de": "Deutsch"
-  },
-  "process": {
-    "eyebrow": "Processus",
-    "title": "Du brief à la mise en ligne",
-    "text": "Une boucle courte : figer le périmètre, livrer une tranche utilisable, puis solidifier pour la prod.",
-    "steps": {
-      "scope": {
-        "title": "Cadrage",
-        "text": "Un seul job produit, des contraintes et des métriques — pas de backlog flottant."
-      },
-      "build": {
-        "title": "Construction",
-        "text": "Des tranches verticales cliquables : UI, API, données et auth avancent ensemble."
-      },
-      "ship": {
-        "title": "Livraison",
-        "text": "Sortie store ou web, monitoring, et une voie claire pour l’itération suivante."
-      }
-    }
   }
 }

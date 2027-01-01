@@ -1,53 +1,22 @@
-# VCore_Labs Design System — Retro-Futurism
+# VCore_Labs: дизайн сайта
 
-## Brand
-- Name: VCore_Labs
-- Pattern: Bento Grid + Atomic-age retro-futurism
-- Mood: optimistic sci-fi, CRT, horizon grid, chrome corners
+Сайт для заказчиков разработки. Четыре продукта служат доказательством, а не витриной.
 
-## Accents
-**Locked default:** `sunset` (`#FF5C1A` / dark `#FF7A3D`)
+## Идея
+Каждый продукт начинается с житейской ситуации одним предложением. Страница заканчивается пустым полем для ситуации посетителя: текст уходит в Telegram.
 
-| Preset | Light | Dark | Notes |
-|--------|-------|------|-------|
-| sunset (default) | #FF5C1A | #FF7A3D | Locked current brand accent |
-| chrome | #0F9B9B | #3DE0E0 | Teal primary, orange as chrome |
-| cobalt | #2F6FED | #6B9CFF | Signal blue |
-| acid | #65A30D | #A3E635 | Terminal green-lime |
-| signal | #E11D48 | #FB7185 | Alert / retro red |
-| amber | #D97706 | #FBBF24 | Warm gold |
-| aqua | #0891B2 | #22D3EE | Cyan water |
-| mint | #059669 | #34D399 | Soft emerald |
-| copper | #C26B2E | #E8A06A | Metal warm |
-| volt | #A3B018 | #D9F03A | Chartreuse |
-| frost | #0284C7 | #38BDF8 | Cold sky |
+## Правила
+- Рамка нейтральная: белый или почти чёрный фон, один чёрный акцент на кнопке отправки.
+- Цвет принадлежит продуктам: бот #6b1137, QR Platform #07658f, SnapDone #ffc845, Task Hub #d9e2ee.
+- Заголовки: Fira Sans Extra Condensed 800. Текст: Onest. Не брать Sofia Sans: в ней болгарские формы кириллицы.
+- Без карточек в сетке, градиентов, свечения и появления блоков при прокрутке.
+- Факты только проверяемые. О клиентах, сроках и ценах не писать без согласования.
 
-Switch via nav accent picker (`data-accent` on `<html>`). Storage key: `vcore-accent`.
+## Скриншоты
+- `public/projects/<id>/*.webp`, 720×1440, без рамки: рамку рисует CSS. Порядок в `src/lib/projects.ts` совпадает с подписями `shots` в `messages`.
+- Данные на экранах вымышленные. Данные клиентов не использовать.
 
-## Colors
-| Token | Light | Dark |
-|-------|-------|------|
-| background | #E7EEF6 | #071018 |
-| tile | #F5F8FC | #0F1C2B |
-| foreground | #10243A | #E6F2FF |
-| muted | #4D6580 | #8EABC5 |
-| accent (sunset) | #FF5C1A | #FF7A3D |
-| chrome | #1AA8A8 | #3DE0E0 |
-| border | #9BB4CC | #2F4B66 |
-
-## Typography
-- Display: Orbitron (wide, uppercase tech)
-- Body: Exo 2 (readable, cyrillic)
-
-## Effects
-- Soft CRT scanlines (low opacity)
-- Perspective horizon grid in hero
-- Chrome/accent corner brackets on tiles
-- Hard offset shadows (print/tech poster feel)
-- No purple neon, no heavy glow bloom
-
-## Layout
-- Hero: brand-first, centered, sun + horizon visual
-- Products / Craft: angular bento tiles
-- Light + dark themes via `next-themes`
-- Locales: en, ru, uk, fr, it, es, de
+## SEO
+- Тексты и заголовки: `messages/<язык>.json`, `metaTitle` до 60 знаков, `metaDescription` до 155.
+- После правки содержания поменять `CONTENT_UPDATED` в `src/lib/site.ts`.
+- Картинки для ссылок: `public/og`, 1200×630.

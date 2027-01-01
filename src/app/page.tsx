@@ -11,6 +11,7 @@ export default function RootPage() {
       </head>
       <body>
         <p>
+          {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
           <a href="/en/">Continue to VCore_Labs</a>
         </p>
         <script

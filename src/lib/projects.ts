@@ -1,102 +1,64 @@
-export type ProjectId = "qr" | "taskhub" | "snapdone";
+export type ProjectId = "booking" | "qr" | "snapdone" | "taskhub";
 
-export type ProjectLinkKind = "website" | "appStore" | "googlePlay" | "telegram";
-
-export type ProjectLink = {
-  kind: ProjectLinkKind;
-  href?: string;
-};
+export type ProjectLinkKind = "website" | "appStore" | "telegram";
 
 export type ProjectMeta = {
   id: ProjectId;
+  /** Shown as small print on the project page. */
   stack: readonly string[];
-  accent: string;
-  span: string;
-  featured?: boolean;
-  links: readonly ProjectLink[];
-  cover: string;
-  screens: readonly string[];
+  links: readonly { kind: ProjectLinkKind; href: string }[];
+  /** File names in /public/projects/<id>/, same order as `shots` captions in messages. */
+  shots: readonly string[];
+  /** schema.org SoftwareApplication fields. */
+  schema: { category: string; os: string };
 };
-
-export const projectIds = ["qr", "taskhub", "snapdone"] as const;
 
 export const projects: readonly ProjectMeta[] = [
   {
-    id: "qr",
-    stack: ["React", "Expo", "Express", "MongoDB", "Stripe", "Paddle"],
-    accent: "var(--accent-qr)",
-    span: "md:col-span-2 md:grid md:grid-cols-subgrid",
-    featured: true,
-    links: [
-      { kind: "website", href: "https://qrplatform.tech/" },
-      {
-        kind: "appStore",
-        href: "https://apps.apple.com/us/app/qr-platform/id6755633565",
-      },
-      { kind: "googlePlay" },
-    ],
-    cover: "/projects/qr/cover.png",
-    screens: [
-      "/projects/qr/screenqr-1.webp",
-      "/projects/qr/screenqr-2.webp",
-      "/projects/qr/screenqr-3.webp",
-      "/projects/qr/screenqr-4.webp",
-    ],
+    id: "booking",
+    stack: ["React", "Node.js", "Express", "grammY", "PostgreSQL", "Paddle"],
+    links: [{ kind: "telegram", href: "https://t.me/DemoBotNew_bot" }],
+    shots: ["services", "barber", "master"],
+    schema: { category: "BusinessApplication", os: "Telegram" },
   },
   {
-    id: "taskhub",
-    stack: ["React", "Express", "grammY", "Supabase", "Telegram Mini Apps"],
-    accent: "var(--accent-task)",
-    span: "",
+    id: "qr",
+    stack: ["React", "React Native", "Expo", "Express", "MongoDB", "Paddle"],
     links: [
-      { kind: "telegram", href: "https://t.me/bot_TaskHub_bot/directlink" },
+      {
+        kind: "appStore",
+        href: "https://apps.apple.com/us/app/qr-platform-dynamic-qr-code/id6755633565",
+      },
+      { kind: "website", href: "https://qrplatform.tech/" },
     ],
-    cover: "/projects/taskhub/cover.png",
-    screens: [
-      "/projects/taskhub/screenTask-1.webp",
-      "/projects/taskhub/screenTask-2.webp",
-      "/projects/taskhub/screenTask-3.webp",
-      "/projects/taskhub/screenTask-4.webp",
-    ],
+    shots: ["code", "analytics"],
+    schema: { category: "BusinessApplication", os: "iOS, Web" },
   },
   {
     id: "snapdone",
-    stack: ["Expo", "React Native", "Supabase", "OpenAI", "RevenueCat"],
-    accent: "var(--accent-snap)",
-    span: "",
+    stack: ["React Native", "Expo", "Supabase", "OpenAI", "RevenueCat"],
     links: [
       {
         kind: "appStore",
         href: "https://apps.apple.com/us/app/snapdone-ai-resell-listing/id6762214169",
       },
-      { kind: "googlePlay" },
+      { kind: "website", href: "https://snapdone-landing.onrender.com/" },
     ],
-    cover: "/projects/snapdone/cover.png",
-    screens: [
-      "/projects/snapdone/screen-1.webp",
-      "/projects/snapdone/screen-2.webp",
-      "/projects/snapdone/screen-3.webp",
-    ],
+    shots: ["listing", "copy"],
+    schema: { category: "ShoppingApplication", os: "iOS" },
   },
-] as const;
+  {
+    id: "taskhub",
+    stack: ["React", "Node.js", "Express", "grammY", "Supabase", "Paddle"],
+    links: [
+      { kind: "telegram", href: "https://t.me/bot_TaskHub_bot/directlink" },
+    ],
+    shots: ["admin", "worker"],
+    schema: { category: "BusinessApplication", os: "Telegram" },
+  },
+];
 
-/** Aggregated production stack across shipped products. */
-export const studioStack = [
-  "React",
-  "React Native",
-  "Expo",
-  "Express",
-  "Node.js",
-  "MongoDB",
-  "Supabase",
-  "Edge Functions",
-  "grammY",
-  "Telegram Mini Apps",
-  "OpenAI",
-  "Stripe",
-  "Paddle",
-  "RevenueCat",
-] as const;
+export const projectIds: readonly ProjectId[] = projects.map((p) => p.id);
 
 export function isProjectId(value: string): value is ProjectId {
   return (projectIds as readonly string[]).includes(value);
@@ -110,5 +72,10 @@ export function getProject(id: ProjectId): ProjectMeta {
   return project;
 }
 
-export const craftIds = ["web", "mobile", "telegram", "ai"] as const;
-export type CraftId = (typeof craftIds)[number];
+/** What we build, each row backed by released products. */
+export const services = [
+  { id: "bots", examples: ["booking", "taskhub"] },
+  { id: "mobile", examples: ["qr", "snapdone"] },
+  { id: "web", examples: ["qr"] },
+  { id: "ai", examples: ["snapdone"] },
+] as const satisfies readonly { id: string; examples: readonly ProjectId[] }[];

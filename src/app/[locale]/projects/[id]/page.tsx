@@ -1,13 +1,12 @@
-import { notFound } from "next/navigation";
-import { setRequestLocale, getTranslations } from "next-intl/server";
 import type { Metadata } from "next";
-import { projectIds, isProjectId } from "@/lib/projects";
-import { ProjectDetail } from "@/components/ProjectDetail";
-import {
-  absoluteUrl,
-  getSiteUrl,
-  languageAlternates,
-} from "@/lib/site";
+import { notFound } from "next/navigation";
+import { getTranslations, setRequestLocale } from "next-intl/server";
+import { ContactSection } from "@/components/ContactSection";
+import { Phones } from "@/components/Phones";
+import { ProjectJsonLd } from "@/components/SeoJsonLd";
+import { Link } from "@/i18n/navigation";
+import { pageMetadata } from "@/lib/metadata";
+import { getProject, isProjectId, projectIds } from "@/lib/projects";
 
 type Props = {
   params: Promise<{ locale: string; id: string }>;
@@ -22,42 +21,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!isProjectId(id)) {
     return {};
   }
-
-  const t = await getTranslations({ locale, namespace: "projects.items" });
-  const title = `${t(`${id}.name`)} — VCore_Labs`;
-  const description = t(`${id}.tagline`);
-  const pageUrl = absoluteUrl(locale, `projects/${id}`);
-  const coverPath = `/projects/${id}/cover.png`;
-
-  return {
-    metadataBase: new URL(getSiteUrl()),
-    title,
-    description,
-    alternates: {
-      canonical: pageUrl,
-      languages: languageAlternates(`projects/${id}`),
-    },
-    openGraph: {
-      type: "article",
-      url: pageUrl,
-      title,
-      description,
-      siteName: "VCore_Labs",
-      locale,
-      images: [
-        {
-          url: coverPath,
-          alt: t(`${id}.name`),
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title,
-      description,
-      images: [coverPath],
-    },
-  };
+  const t = await getTranslations({ locale, namespace: `projects.items.${id}` });
+  return pageMetadata({
+    locale,
+    path: `projects/${id}`,
+    title: t("metaTitle"),
+    description: t("metaDescription"),
+    image: `/og/${id}.jpg`,
+    imageAlt: t("name"),
+  });
 }
 
 export default async function ProjectPage({ params }: Props) {
@@ -68,5 +40,71 @@ export default async function ProjectPage({ params }: Props) {
     notFound();
   }
 
-  return <ProjectDetail id={id} />;
+  const project = getProject(id);
+  const t = await getTranslations();
+  const item = await getTranslations(`projects.items.${id}`);
+  const features = item.raw("features") as string[];
+
+  return (
+    <>
+      <ProjectJsonLd locale={locale} id={id} />
+
+      <section className={`band band-${id} band-page`}>
+        <div className="wrap band-grid">
+          <div className="band-text">
+            <p className="band-back">
+              <Link href="/#work">← {t("detail.back")}</Link>
+            </p>
+            <h1>{item("name")}</h1>
+            <p className="band-kind">{item("kind")}</p>
+            <p className="band-answer">{item("answer")}</p>
+            <p className="band-links">
+              {project.links.map((link) => (
+                <a key={link.href} className="band-button" href={link.href}>
+                  {t(`detail.linkLabels.${link.kind}`)}
+                </a>
+              ))}
+            </p>
+          </div>
+          <Phones project={project} priority />
+        </div>
+      </section>
+
+      <section className="wrap section split">
+        <div>
+          <h2>{item("situation")}</h2>
+          <p className="about-text">{item("body")}</p>
+        </div>
+        <div>
+          <h2>{t("detail.features")}</h2>
+          <ul className="features">
+            {features.map((feature) => (
+              <li key={feature}>{feature}</li>
+            ))}
+          </ul>
+          <p className="small">
+            {t("detail.stack")}: {project.stack.join(", ")}
+          </p>
+        </div>
+      </section>
+
+      <section className="wrap section">
+        <h2>{t("detail.others")}</h2>
+        <ul className="others">
+          {projectIds
+            .filter((other) => other !== id)
+            .map((other) => (
+              <li key={other}>
+                <Link href={`/projects/${other}`}>
+                  {t(`projects.items.${other}.name`)}
+                </Link>
+                <span>{t(`projects.items.${other}.kind`)}</span>
+              </li>
+            ))}
+        </ul>
+      </section>
+
+      <ContactSection />
+    </>
+  );
 }

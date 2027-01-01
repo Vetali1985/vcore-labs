@@ -1,6 +1,6 @@
 # VCore_Labs
 
-Лендинг product-engineering студии VCore_Labs (Next.js static export, i18n, несколько визуальных скинов).
+Сайт студии VCore_Labs (Next.js static export, 7 языков). Правила дизайна и SEO: `design-system/MASTER.md`.
 
 ## Локальный запуск
 

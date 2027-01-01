@@ -1,23 +1,35 @@
-"use client";
-
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import { projectIds } from "@/lib/projects";
+import { CONTACT_EMAIL, TELEGRAM } from "@/lib/site";
 
 export function SiteFooter() {
   const t = useTranslations("footer");
-  const year = new Date().getFullYear();
+  const items = useTranslations("projects.items");
 
   return (
-    <footer className="border-t border-border px-4 py-10 md:px-6">
-      <div className="mx-auto flex max-w-6xl flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+    <footer className="footer">
+      <div className="wrap footer-row">
         <div>
-          <p className="font-display text-sm font-bold uppercase tracking-[0.14em] text-foreground">
-            VCore_Labs
-          </p>
-          <p className="text-sm text-muted">{t("tagline")}</p>
+          <p className="brand">VCore_Labs</p>
+          <p>{t("tagline")}</p>
+          <p>© {new Date().getFullYear()} VCore_Labs</p>
         </div>
-        <p className="text-sm text-muted">
-          © {year} {t("rights")}
-        </p>
+        <ul>
+          {projectIds.map((id) => (
+            <li key={id}>
+              <Link href={`/projects/${id}`}>{items(`${id}.name`)}</Link>
+            </li>
+          ))}
+        </ul>
+        <ul>
+          <li>
+            <a href={`https://t.me/${TELEGRAM}`}>Telegram @{TELEGRAM}</a>
+          </li>
+          <li>
+            <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+          </li>
+        </ul>
       </div>
     </footer>
   );

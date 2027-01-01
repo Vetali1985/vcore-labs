@@ -1,6 +1,12 @@
 import { routing, type AppLocale } from "@/i18n/routing";
 import { projectIds } from "@/lib/projects";
 
+export const CONTACT_EMAIL = "vcorelabsstudio@gmail.com";
+export const TELEGRAM = "VcoreLabs";
+
+/** Update when page content changes: search engines ignore dates that move on every build. */
+export const CONTENT_UPDATED = "2027-01-01";
+
 export const DEFAULT_SITE_URL = "https://vcore-labs.onrender.com";
 
 export function getSiteUrl(): string {
@@ -42,7 +48,7 @@ export function sitemapEntries(): {
   priority: number;
   alternates: { languages: Record<string, string> };
 }[] {
-  const now = new Date();
+  const now = new Date(CONTENT_UPDATED);
   const entries: {
     url: string;
     lastModified: Date;
