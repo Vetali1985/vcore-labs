@@ -7,7 +7,7 @@ export const TELEGRAM = "stekmastudio";
 /** Update when page content changes: search engines ignore dates that move on every build. */
 export const CONTENT_UPDATED = "2027-01-01";
 
-export const DEFAULT_SITE_URL = "https://vcore-labs.onrender.com";
+export const DEFAULT_SITE_URL = "https://stekma-studio.onrender.com";
 
 export function getSiteUrl(): string {
   const fromEnv = process.env.NEXT_PUBLIC_SITE_URL?.trim();

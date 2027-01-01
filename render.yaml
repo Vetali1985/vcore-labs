@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: vcore-labs
+    name: stekma-studio
     runtime: static
     plan: free
     region: oregon
