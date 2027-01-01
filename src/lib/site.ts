@@ -2,7 +2,7 @@ import { routing, type AppLocale } from "@/i18n/routing";
 import { projectIds } from "@/lib/projects";
 
 export const CONTACT_EMAIL = "vcorelabsstudio@gmail.com";
-export const TELEGRAM = "VcoreLabs";
+export const TELEGRAM = "stekmastudio";
 
 /** Update when page content changes: search engines ignore dates that move on every build. */
 export const CONTENT_UPDATED = "2027-01-01";
