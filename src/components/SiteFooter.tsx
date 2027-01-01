@@ -11,9 +11,9 @@ export function SiteFooter() {
     <footer className="footer">
       <div className="wrap footer-row">
         <div>
-          <p className="brand">Stekma</p>
+          <p className="brand">Stekma Studio</p>
           <p>{t("tagline")}</p>
-          <p>© {new Date().getFullYear()} Stekma</p>
+          <p>© {new Date().getFullYear()} Stekma Studio</p>
         </div>
         <ul>
           {projectIds.map((id) => (

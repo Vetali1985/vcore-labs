@@ -1,6 +1,6 @@
-# Stekma
+# Stekma Studio
 
-Сайт студии Stekma (Next.js static export, 7 языков). Правила дизайна и SEO: `design-system/MASTER.md`.
+Сайт студии Stekma Studio (Next.js static export, 7 языков). Правила дизайна и SEO: `design-system/MASTER.md`.
 
 ## Локальный запуск
 

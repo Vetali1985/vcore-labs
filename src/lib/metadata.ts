@@ -34,7 +34,7 @@ export function pageMetadata(input: {
       url,
       title,
       description,
-      siteName: "Stekma",
+      siteName: "Stekma Studio",
       locale: ogLocales[locale] ?? "en_US",
       images,
     },

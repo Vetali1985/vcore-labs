@@ -1,6 +1,6 @@
 {
   "meta": {
-    "title": "Création de bots Telegram et d'applications | Stekma",
+    "title": "Création de bots Telegram et d'applications | Stekma Studio",
     "description": "Nous créons des bots Telegram, des applications mobiles et des services web pour ce que vous faites encore à la main. Voyez quatre produits en service."
   },
   "nav": {
@@ -31,7 +31,7 @@
         "kind": "Bot Telegram pour salons, barbiers et indépendants",
         "situation": "Une cliente veut réserver à 23 h 40 et la coiffeuse dort déjà",
         "answer": "Le bot affiche les créneaux libres, prend le rendez-vous et envoie le rappel. Le matin, le planning est prêt.",
-        "metaTitle": "Bot de réservation Telegram pour salons | Stekma",
+        "metaTitle": "Bot de réservation Telegram pour salons | Stekma Studio",
         "metaDescription": "Bot Telegram pour salon, barbier ou indépendant : réservation en ligne, rappels, report, planning du jour et rapports. Démo disponible.",
         "body": "La cliente ouvre le bot et choisit une prestation, une personne et une heure. Le professionnel est averti de chaque réservation ou annulation. Le gérant suit les prestations, l'équipe et les rapports. Le même bot change d'allure entre une onglerie et un barbier : nous adaptons le design.",
         "features": [
@@ -51,7 +51,7 @@
         "kind": "Service web et application iPhone",
         "situation": "Le menu est déjà imprimé et le lien vient de changer",
         "answer": "Vous modifiez l'adresse dans l'application et le code imprimé continue de fonctionner. Rien à réimprimer.",
-        "metaTitle": "QR codes modifiables après impression | Stekma",
+        "metaTitle": "QR codes modifiables après impression | Stekma Studio",
         "metaDescription": "QR Platform crée des QR codes dont le lien se modifie après impression. Statistiques, Wi-Fi, cartes de visite, PDF. Web et App Store.",
         "body": "QR Platform crée des codes pour liens, Wi-Fi, cartes de visite, PDF et images. La destination se modifie après impression et les statistiques montrent combien de personnes ont scanné le code. Disponible dans le navigateur et sur iPhone, avec des offres gratuite et payantes.",
         "features": [
@@ -70,7 +70,7 @@
         "kind": "Application iPhone avec IA",
         "situation": "L'objet dort dans un carton depuis un mois, faute d'annonce",
         "answer": "Photographiez l'objet et recevez un texte prêt pour eBay, Etsy ou Amazon : titre, description, tags et prix estimé.",
-        "metaTitle": "Annonces eBay et Etsy à partir d'une photo | Stekma",
+        "metaTitle": "Annonces eBay et Etsy à partir d'une photo | Stekma Studio",
         "metaDescription": "SnapDone rédige une annonce à partir d'une photo : titre, catégorie, description, tags, état et prix estimé pour eBay, Etsy ou Amazon.",
         "body": "SnapDone reconnaît l'objet sur la photo et prépare un brouillon pour la place de marché choisie. Le vendeur vérifie les faits, copie un champ ou tout le texte et le colle là où il vend. Le prix est une estimation de l'IA, pas une donnée de ventes réelles.",
         "features": [
@@ -89,7 +89,7 @@
         "kind": "Telegram Mini App pour les équipes",
         "situation": "Le projecteur est en panne et personne ne sait à qui le dire",
         "answer": "La demande se crée dans Telegram, quelqu'un la prend en charge et l'administrateur voit ce qui est ouvert ou terminé.",
-        "metaTitle": "Demandes et tâches d'équipe dans Telegram | Stekma",
+        "metaTitle": "Demandes et tâches d'équipe dans Telegram | Stekma Studio",
         "metaDescription": "Task Hub garde les demandes et tâches de l'équipe dans Telegram : rôles, notifications, statistiques et export CSV ou Excel.",
         "body": "Un membre décrit le problème et choisit un lieu et une catégorie. Un exécutant prend la tâche en charge, puis la clôture. L'administrateur voit l'ensemble avec les statistiques. Aucun logiciel à installer : tout s'ouvre dans Telegram.",
         "features": [

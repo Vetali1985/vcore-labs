@@ -819,3 +819,8 @@ main {
     transition: none;
   }
 }
+
+/* The two-word name stacks tightly beside the icon on phones */
+.nav .brand {
+  line-height: 1.1;
+}

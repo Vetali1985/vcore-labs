@@ -49,7 +49,8 @@ export async function HomeJsonLd({ locale }: { locale: string }) {
           {
             "@type": "Organization",
             "@id": `${siteUrl}/#organization`,
-            name: "Stekma",
+            name: "Stekma Studio",
+            alternateName: "Stekma",
             url: absoluteUrl(locale),
             logo: `${siteUrl}/icon.png`,
             email: CONTACT_EMAIL,
@@ -68,7 +69,7 @@ export async function HomeJsonLd({ locale }: { locale: string }) {
             "@type": "WebSite",
             "@id": `${siteUrl}/#website`,
             url: absoluteUrl(locale),
-            name: "Stekma",
+            name: "Stekma Studio",
             inLanguage: locale,
             publisher: { "@id": `${siteUrl}/#organization` },
           },
@@ -106,7 +107,7 @@ export async function ProjectJsonLd({
           {
             "@type": "Organization",
             "@id": `${siteUrl}/#organization`,
-            name: "Stekma",
+            name: "Stekma Studio",
             url: absoluteUrl(locale),
             logo: `${siteUrl}/icon.png`,
           },
@@ -116,7 +117,7 @@ export async function ProjectJsonLd({
               {
                 "@type": "ListItem",
                 position: 1,
-                name: "Stekma",
+                name: "Stekma Studio",
                 item: absoluteUrl(locale),
               },
               {
