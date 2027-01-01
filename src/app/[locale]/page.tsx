@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { BriefForm } from "@/components/BriefForm";
 import { ContactSection } from "@/components/ContactSection";
+import { PhoneRing } from "@/components/PhoneRing";
 import { ProjectBand } from "@/components/ProjectBand";
 import { HomeJsonLd } from "@/components/SeoJsonLd";
 import { Link } from "@/i18n/navigation";
@@ -36,13 +37,30 @@ export default async function HomePage({ params }: Props) {
 
       <section className="wrap hero">
         <h1>{t("hero.title")}</h1>
-        <p className="lead">{t("hero.text")}</p>
-        <BriefForm id="brief" />
+        <div className="hero-body">
+          <div>
+            <p className="lead">{t("hero.text")}</p>
+            <BriefForm id="brief" />
+          </div>
+          <PhoneRing
+            items={projects.map(({ id }) => ({
+              id,
+              name: t(`projects.items.${id}.name`),
+              kind: t(`projects.items.${id}.kind`),
+            }))}
+            labels={{
+              prev: t("ring.prev"),
+              next: t("ring.next"),
+              pause: t("ring.pause"),
+              play: t("ring.play"),
+            }}
+          />
+        </div>
       </section>
 
       <div id="work">
-        {projects.map((project, index) => (
-          <ProjectBand key={project.id} project={project} priority={index === 0} />
+        {projects.map((project) => (
+          <ProjectBand key={project.id} project={project} priority={false} />
         ))}
       </div>
 

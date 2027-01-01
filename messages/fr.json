@@ -176,5 +176,11 @@
     "it": "Italiano",
     "es": "Español",
     "de": "Deutsch"
+  },
+  "ring": {
+    "prev": "Produit précédent",
+    "next": "Produit suivant",
+    "pause": "Arrêter la rotation",
+    "play": "Lancer la rotation"
   }
 }

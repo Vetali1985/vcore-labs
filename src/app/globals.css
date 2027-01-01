@@ -237,11 +237,11 @@ a {
 
 /* First screen */
 .hero {
-  padding-block: clamp(2.5rem, 6vw, 5rem) clamp(1rem, 2vw, 2rem);
+  padding-block: clamp(2.5rem, 4vw, 3.5rem) clamp(1rem, 2vw, 2rem);
 }
 
 .hero h1 {
-  font-size: clamp(3.25rem, 8vw, 6.75rem);
+  font-size: clamp(3.25rem, 7.4vw, 6.25rem);
   line-height: 0.9;
 }
 
@@ -313,9 +313,210 @@ a {
   }
 }
 
+.hero-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+/*
+  Phone carousel. Every phone is a real slab: screen, back and five slices between them.
+  --turn counts steps; the wheel and the name drum below both read it.
+*/
+.carousel {
+  --turn: 0;
+  --w: 9rem;
+  --r: 15rem;
+  --ease: cubic-bezier(0.3, 0, 0.1, 1);
+  margin-top: 2.5rem;
+}
+
+.ring-stage {
+  position: relative;
+  height: calc(var(--w) * 2 + 7rem);
+  /* bleed to the screen edges on phones */
+  margin-inline: calc(50% - 50vw);
+  overflow: clip;
+  perspective: 62rem;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.carousel[data-dragging] .ring-stage {
+  cursor: grabbing;
+}
+
+.ring-wheel,
+.ring-phone {
+  position: absolute;
+  left: 50%;
+  top: 4rem;
+  width: var(--w);
+  height: calc(var(--w) * 2);
+  transform-style: preserve-3d;
+}
+
+.ring-wheel {
+  margin-left: calc(var(--w) / -2);
+  transform: translateZ(calc(var(--r) * -1)) rotateX(-8deg)
+    rotateY(calc(var(--turn) * -45deg));
+  transition: transform 1000ms var(--ease);
+}
+
+.carousel[data-dragging] .ring-wheel,
+.carousel[data-dragging] .drum-wheel {
+  transition: none;
+}
+
+.ring-phone {
+  left: 0;
+  top: 0;
+  transform: rotateY(calc(var(--i) * 45deg)) translateZ(var(--r));
+}
+
+.ring-phone > * {
+  position: absolute;
+  inset: -5px;
+  border-radius: calc(var(--w) * 0.13 + 5px);
+}
+
+.ring-edge {
+  background: #39475a;
+  transform: translateZ(calc((var(--e) - 2) * 2.5px));
+}
+
+.ring-screen {
+  width: calc(100% + 10px);
+  max-width: none;
+  height: calc(100% + 10px);
+  border: 5px solid #0c0d10;
+  background: #0c0d10;
+  transform: translateZ(6.5px);
+  backface-visibility: hidden;
+}
+
+.ring-back {
+  display: grid;
+  place-items: center;
+  background: #16263a;
+  transform: rotateY(180deg) translateZ(6.5px);
+  backface-visibility: hidden;
+}
+
+.ring-back img {
+  border-radius: 0.625rem;
+}
+
+.ring-floor {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: calc(var(--r) * 2.4);
+  height: 5rem;
+  margin-left: calc(var(--r) * -1.2);
+  background: radial-gradient(closest-side, rgb(8 19 31 / 0.22), transparent);
+}
+
+.dark .ring-floor {
+  background: radial-gradient(closest-side, rgb(0 0 0 / 0.6), transparent);
+}
+
+.ring-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+
+.drum {
+  flex: 1;
+  min-width: 0;
+  height: 4.5rem;
+  perspective: 30rem;
+}
+
+.drum-wheel {
+  position: relative;
+  height: 100%;
+  transform-style: preserve-3d;
+  transform: translateZ(-2.25rem) rotateX(calc(var(--turn) * 90deg));
+  transition: transform 1000ms var(--ease);
+}
+
+.drum-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  line-height: 1.25;
+  transform: rotateX(calc(var(--i) * -90deg)) translateZ(2.25rem);
+  backface-visibility: hidden;
+}
+
+.drum-face a {
+  align-self: flex-start;
+  font-size: 1.25rem;
+  font-weight: 650;
+}
+
+.drum-face span {
+  color: var(--muted);
+  font-size: 0.9375rem;
+}
+
+.ring-buttons {
+  display: flex;
+}
+
+.ring-buttons button {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.icon-play,
+.carousel[data-playing="false"] .icon-pause {
+  display: none;
+}
+
+.carousel[data-playing="false"] .icon-play {
+  display: block;
+}
+
+@media (min-width: 64rem) {
+  .hero-body {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 3rem;
+  }
+
+  .carousel {
+    --w: 11.5rem;
+    --r: 20rem;
+    margin-top: -2.5rem;
+  }
+
+  .ring-stage {
+    margin-inline: -4rem calc(50% - 25vw - 3rem);
+  }
+
+  .hero .brief-row {
+    flex-direction: column;
+  }
+}
+
+main {
+  overflow-x: clip;
+}
+
 /* Product bands */
 .band {
-  overflow: hidden;
+  /* clip, not hidden: hidden would become the scroller of the view() timeline */
+  overflow: clip;
 }
 
 .band:nth-child(even),
@@ -391,6 +592,28 @@ a {
   border-radius: clamp(1rem, 4vw, 2rem);
   background: #0c0d10;
   box-shadow: 0 0 0 clamp(4px, 0.6vw, 8px) var(--frame);
+}
+
+/* Phones turn to face the reader as their band comes up. Older browsers show them straight. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .phones {
+      perspective: 80rem;
+      view-timeline: --band block;
+    }
+
+    .phones img {
+      animation: face-reader linear both;
+      animation-timeline: --band;
+      animation-range: entry 10% cover 45%;
+    }
+  }
+}
+
+@keyframes face-reader {
+  from {
+    transform: rotateY(-38deg) rotateX(8deg);
+  }
 }
 
 .phones img:nth-child(2) {
@@ -579,6 +802,15 @@ a {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .ring-wheel,
+  .drum-wheel {
+    transition: none;
+  }
+
+  .ring-toggle {
+    display: none !important;
+  }
+
   html {
     scroll-behavior: auto;
   }
