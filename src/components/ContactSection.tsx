@@ -6,13 +6,15 @@ export function ContactSection() {
   const t = useTranslations("contact");
 
   return (
-    <section id="contact" className="wrap section contact">
+    <section id="contact" className="section contact">
+      <div className="wrap">
       <h2>{t("title")}</h2>
       <BriefForm id="brief-contact" />
       <p>
         {t("emailCta")}:{" "}
         <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. {t("text")}
       </p>
+      </div>
     </section>
   );
 }

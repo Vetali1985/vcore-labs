@@ -1,12 +1,17 @@
 @import "tailwindcss";
 
 /*
-  The frame is neutral on purpose: colour belongs to the products.
-  Each band wears the colours of the app it shows.
+  Three colours, all from the logo: navy, white, orange.
+  Orange marks one thing only: the button that sends the brief.
+  The app screens bring their own colours, so the page adds none.
 */
 :root {
   --bg: #ffffff;
-  --fg: #14171c;
+  --fg: #08131f;
+  --panel: #edf0f3;
+  --frame: #0c0d10;
+  --accent: #ff5a1f;
+  --on-accent: #08131f;
   --muted: #565d68;
   --line: #d5d9df;
   --field: #ffffff;
@@ -16,11 +21,13 @@
 }
 
 .dark {
-  --bg: #101216;
+  --bg: #08131f;
+  --panel: #101e2d;
+  --frame: #43556a;
   --fg: #f1f3f5;
-  --muted: #a3abb6;
-  --line: #333943;
-  --field: #181b21;
+  --muted: #a5b1be;
+  --line: #2a3a4b;
+  --field: #101e2d;
   color-scheme: dark;
 }
 
@@ -90,7 +97,7 @@ a {
   padding-block: clamp(4rem, 9vw, 7rem);
 }
 
-.section + .section {
+.section + .section:not(.contact) {
   padding-top: 0;
 }
 
@@ -131,9 +138,16 @@ a {
 }
 
 .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
   font-weight: 700;
   letter-spacing: -0.01em;
   text-decoration: none;
+}
+
+.brand img {
+  border-radius: 0.375rem;
 }
 
 .nav-links {
@@ -223,7 +237,7 @@ a {
 
 /* First screen */
 .hero {
-  padding-block: clamp(2.5rem, 6vw, 5rem) clamp(3rem, 6vw, 5rem);
+  padding-block: clamp(2.5rem, 6vw, 5rem) clamp(1rem, 2vw, 2rem);
 }
 
 .hero h1 {
@@ -277,8 +291,8 @@ a {
   padding-inline: 1.75rem;
   white-space: nowrap;
   font-weight: 650;
-  color: var(--bg);
-  background: var(--fg);
+  color: var(--on-accent);
+  background: var(--accent);
   border-radius: 0.625rem;
   cursor: pointer;
   touch-action: manipulation;
@@ -301,29 +315,12 @@ a {
 
 /* Product bands */
 .band {
-  background: var(--band);
-  color: var(--ink);
   overflow: hidden;
 }
 
-.band-booking {
-  --band: #6b1137;
-  --ink: #ffffff;
-}
-
-.band-qr {
-  --band: #07658f;
-  --ink: #ffffff;
-}
-
-.band-snapdone {
-  --band: #ffc845;
-  --ink: #16171b;
-}
-
-.band-taskhub {
-  --band: #d9e2ee;
-  --ink: #14171c;
+.band:nth-child(even),
+.band-page {
+  background: var(--panel);
 }
 
 .band-grid {
@@ -393,7 +390,7 @@ a {
   height: auto;
   border-radius: clamp(1rem, 4vw, 2rem);
   background: #0c0d10;
-  box-shadow: 0 0 0 clamp(4px, 0.6vw, 8px) #0c0d10;
+  box-shadow: 0 0 0 clamp(4px, 0.6vw, 8px) var(--frame);
 }
 
 .phones img:nth-child(2) {
@@ -538,13 +535,29 @@ a {
   color: var(--muted);
 }
 
-.contact > p {
+/* The page ends on the logo's navy, in both themes */
+.contact {
+  --fg: #ffffff;
+  --muted: #a5b1be;
+  --field: #101e2d;
+  background: #08131f;
+  color: var(--fg);
+}
+
+.dark .contact {
+  background: #101e2d;
+}
+
+.contact .brief input {
+  border-color: #ffffff;
+}
+
+.contact .wrap > p {
   margin-top: 1.75rem;
 }
 
 /* Footer */
 .footer {
-  border-top: 1px solid var(--line);
   padding-block: 2.5rem;
   font-size: 0.9375rem;
 }

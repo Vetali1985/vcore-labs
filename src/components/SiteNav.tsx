@@ -13,6 +13,8 @@ export function SiteNav() {
     <header className="nav">
       <nav className="wrap nav-row" aria-label={a11y("primaryNav")}>
         <Link href="/" className="brand">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/apple-touch-icon.png" alt="" width={32} height={32} />
           VCore_Labs
         </Link>
         <div className="nav-links">
