@@ -824,3 +824,44 @@ main {
 .nav .brand {
   line-height: 1.1;
 }
+
+/* App documents: privacy policy and support */
+.doc {
+  max-width: 50rem;
+}
+
+.doc h1 {
+  font-size: clamp(1.75rem, 9.5vw, 4.5rem);
+}
+
+.doc h2 {
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  line-height: 1.05;
+  margin-top: 2.5rem;
+}
+
+.doc p,
+.doc ul {
+  margin-top: 1rem;
+}
+
+.doc .doc-app {
+  margin: 0 0 0.75rem;
+  font-weight: 650;
+}
+
+.doc ul {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+
+.doc li + li {
+  margin-top: 0.5rem;
+}
+
+.doc .doc-contact {
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}

@@ -5,7 +5,16 @@ export const CONTACT_EMAIL = "stekmastudio@gmail.com";
 export const TELEGRAM = "stekmastudio";
 
 /** Update when page content changes: search engines ignore dates that move on every build. */
-export const CONTENT_UPDATED = "2027-01-01";
+export const CONTENT_UPDATED = "2027-01-02";
+
+/** Pages the App Store listing of Flubless Prompter links to. */
+export const flublessDocs = ["privacy", "support"] as const;
+
+export type FlublessDoc = (typeof flublessDocs)[number];
+
+export function isFlublessDoc(value: string): value is FlublessDoc {
+  return (flublessDocs as readonly string[]).includes(value);
+}
 
 export const DEFAULT_SITE_URL = "https://stekma-studio.onrender.com";
 
@@ -73,6 +82,16 @@ export function sitemapEntries(): {
         changeFrequency: "monthly",
         priority: 0.7,
         alternates: { languages: languageAlternates(`projects/${id}`) },
+      });
+    }
+
+    for (const doc of flublessDocs) {
+      entries.push({
+        url: absoluteUrl(locale, `flubless/${doc}`),
+        lastModified: now,
+        changeFrequency: "monthly",
+        priority: 0.3,
+        alternates: { languages: languageAlternates(`flubless/${doc}`) },
       });
     }
   }

@@ -182,5 +182,91 @@
     "next": "Next product",
     "pause": "Stop rotation",
     "play": "Start rotation"
+  },
+  "flubless": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "metaTitle": "Flubless Prompter: Privacy Policy",
+      "metaDescription": "Flubless Prompter collects no data. Scripts and recordings stay on your iPhone.",
+      "updated": "Last updated: January 2, 2027",
+      "intro": "Flubless Prompter is an iPhone teleprompter app by Stekma Studio. The app does not collect your data: it has no account, no analytics, no ads and no server of ours.",
+      "sections": [
+        {
+          "title": "What stays on your iPhone",
+          "items": [
+            "Scripts, settings and recordings are stored in the app on your device. We do not receive them.",
+            "If you use iPhone backups, Apple may include app data in them, according to your Apple settings.",
+            "Deleting the app deletes the data stored in it. Videos you saved to Photos stay in Photos."
+          ]
+        },
+        {
+          "title": "Permissions",
+          "items": [
+            "Camera: to film you while you read.",
+            "Microphone: to record sound and to let the text wait while you are silent.",
+            "Photos, add only: to save a finished video when you ask. The app cannot see your other photos.",
+            "You can change permissions at any time in iPhone Settings."
+          ]
+        },
+        {
+          "title": "If you write to us",
+          "items": [
+            "We receive your email address and your message, and use them only to reply to you. Ask us and we will delete the conversation."
+          ]
+        },
+        {
+          "title": "Children",
+          "items": [
+            "The app does not collect data from anyone, including children."
+          ]
+        },
+        {
+          "title": "Changes",
+          "items": [
+            "If this policy changes, we will update this page and the date above."
+          ]
+        }
+      ],
+      "contact": "Questions about privacy:"
+    },
+    "support": {
+      "title": "Support",
+      "metaTitle": "Flubless Prompter: Support",
+      "metaDescription": "Help with Flubless Prompter for iPhone: camera, microphone, saving videos and retaking a line.",
+      "intro": "Having trouble with Flubless Prompter? Start with the answers below.",
+      "sections": [
+        {
+          "title": "The camera or microphone does not work",
+          "items": [
+            "Open iPhone Settings, find Flubless and allow Camera and Microphone."
+          ]
+        },
+        {
+          "title": "The video is not saved to Photos",
+          "items": [
+            "Open iPhone Settings, find Flubless and allow adding photos. Also check the free space on your iPhone."
+          ]
+        },
+        {
+          "title": "I stumbled on a line",
+          "items": [
+            "Retake only that line, right away or later from the finished take."
+          ]
+        },
+        {
+          "title": "4K is not available",
+          "items": [
+            "It depends on the camera of your iPhone."
+          ]
+        },
+        {
+          "title": "I deleted the app. Can you restore my videos?",
+          "items": [
+            "No. Recordings are stored only on your iPhone and we have no copy. Videos you saved to Photos stay there."
+          ]
+        }
+      ],
+      "contact": "Still not working? Write to us with your iPhone model, iOS version and what happened:"
+    }
   }
 }
